@@ -1,204 +1,203 @@
-# Summary paragraphs and abstracts
+# Đoạn tóm lược và tóm tắt
 
-Read this file whenever the text under review includes an abstract or summary
-paragraph, and always in **abstract-review** mode. It holds the Pass 6
-procedure, the abstract-specific adjustments to Passes 1–4, and the output
-format for abstracts.
+Đọc tệp này bất cứ khi nào văn bản rà soát có phần tóm tắt hoặc đoạn tóm lược
+(summary paragraph), và luôn luôn ở chế độ **abstract-review**. Tệp chứa quy
+trình Lượt 6, các điều chỉnh riêng cho tóm tắt ở Lượt 1–4, và định dạng báo cáo
+cho tóm tắt.
 
-## Pass 6: Summary Paragraph Structure
+## Lượt 6: Cấu trúc đoạn tóm lược
 
-Structural review stays a writing review: you verify that a result statement
-exists, is marked, and sits in the right position — you do not judge whether the
-result is the paper's most important finding, or whether the comparison to prior
-work is fair. Those are content questions and belong to peer review.
+Rà soát cấu trúc vẫn là rà soát văn phong: bạn xác minh rằng có một câu nêu kết
+quả, câu đó được đánh dấu rõ, và nằm đúng vị trí — bạn không đánh giá kết quả đó
+có phải là phát hiện quan trọng nhất của bài hay không, hay việc so sánh với công
+trình trước có công bằng không. Đó là câu hỏi về nội dung và thuộc về phản biện
+chuyên môn.
 
-The rules are venue-dependent in both directions: Nature requires the summary
-paragraph to be fully referenced, while most journals forbid citations in
-abstracts outright, and word limits vary widely. When the venue is unknown, use
-the defaults, state that you have done so, and flag venue-dependent items as
-conditional rather than as errors.
+Các quy tắc phụ thuộc nơi đăng theo cả hai chiều: Nature yêu cầu đoạn tóm lược
+phải có trích dẫn đầy đủ, trong khi phần lớn tạp chí cấm hẳn trích dẫn trong tóm
+tắt, và giới hạn số từ rất khác nhau. Khi chưa biết nơi đăng, dùng giá trị mặc
+định, nói rõ bạn đã làm vậy, và đánh dấu các mục phụ thuộc nơi đăng là có điều
+kiện thay vì là lỗi.
 
-The reference structure is Nature's, which is prescriptive about both the sequence
-of rhetorical moves and how many sentences each is allowed. Other venues differ in
-budget but rarely in sequence — the funnel from general field to specific result and
-back out to general significance is close to universal.
+Cấu trúc tham chiếu là của Nature, vốn quy định chặt cả trình tự các bước tu từ
+(move) lẫn số câu cho mỗi bước. Các nơi đăng khác khác nhau về ngân sách nhưng
+hiếm khi khác về trình tự — cái phễu từ lĩnh vực chung đến kết quả cụ thể rồi mở
+ra ý nghĩa chung gần như phổ quát.
 
-**Step 1 — Establish the active parameters.**
+**Bước 1 — Xác lập các tham số áp dụng.**
 
-If the target venue is not stated, do not stop to ask: use the defaults below and
-invite the author to name the venue so the findings can be checked against its
-rules. Either way, record the parameters at the top of the report so the author
-can see what the findings are being measured against. Defaults, if no venue is
-given:
+Nếu chưa nêu nơi đăng mục tiêu, đừng dừng lại để hỏi: dùng các giá trị mặc định
+dưới đây và mời tác giả cho biết nơi đăng để đối chiếu phát hiện với quy định của
+nơi đó. Dù thế nào, ghi các tham số ở đầu báo cáo để tác giả thấy phát hiện đang
+được đo theo chuẩn nào. Giá trị mặc định khi chưa có nơi đăng:
 
-| Parameter | Default | Notes |
+| Tham số | Mặc định | Ghi chú |
 |-----------|---------|-------|
-| Word target | 200 | Nature's stated target for a summary paragraph |
-| Word ceiling | 300 | Applies only when the broader-perspective move is present |
-| Citations in summary | Permitted | Nature requires the summary be fully referenced; most other journals forbid citations in abstracts entirely — if the venue is unknown, report citation findings as conditional, not as errors |
-| Numbers and units | Essential only | See Step 5 |
-| Abbreviations | Essential only | See Pass 4 |
+| Số từ mục tiêu | 200 | Mục tiêu Nature nêu cho đoạn tóm lược |
+| Số từ tối đa | 300 | Chỉ áp dụng khi có bước "góc nhìn rộng hơn" |
+| Trích dẫn trong tóm lược | Được phép | Nature yêu cầu đoạn tóm lược có trích dẫn đầy đủ; phần lớn tạp chí khác cấm hẳn trích dẫn trong tóm tắt — nếu chưa biết nơi đăng, báo phát hiện về trích dẫn là có điều kiện, không phải lỗi |
+| Số liệu và đơn vị | Chỉ khi thiết yếu | Xem Bước 5 |
+| Chữ viết tắt | Chỉ khi thiết yếu | Xem Lượt 4 |
 
-If the user names a different venue or a different limit, use theirs and say so in
-the report header. Do not apply Nature's 200-word target to a journal that allows
-250, and do not flag citations as an error in a venue that requires them.
+Nếu người dùng nêu nơi đăng khác hoặc giới hạn khác, dùng của họ và nói rõ trong
+phần đầu báo cáo. Không áp mục tiêu 200 từ của Nature cho một tạp chí cho phép
+250, và không đánh dấu trích dẫn là lỗi ở nơi đăng yêu cầu trích dẫn.
 
-**Step 2 — Segment the paragraph into moves.**
+**Bước 2 — Chia đoạn thành các bước tu từ.**
 
-Assign every sentence to exactly one move. Sentences that fit no move are tagged
-unassigned, which is itself a finding.
+Gán mỗi câu vào đúng một bước. Câu nào không thuộc bước nào được gắn nhãn chưa
+gán, và bản thân điều đó đã là một phát hiện.
 
-| # | Move | Budget | Required | Test |
+| # | Bước | Ngân sách | Bắt buộc | Phép thử |
 |---|------|--------|----------|------|
-| 1 | Field introduction | 1–2 sentences | Yes | Comprehensible to a scientist in any discipline |
-| 2 | Detailed background | 2–3 sentences | Yes | Comprehensible to scientists in related disciplines |
-| 3 | Problem statement | 1 sentence | Yes | States the general problem this study addresses |
-| 4 | Main result | 1 sentence | Yes | Introduced by "Here we show" or equivalent |
-| 5 | Result against prior belief | 2–3 sentences | Yes | Says what the result reveals relative to what was thought before |
-| 6 | General context | 1–2 sentences | Yes | Places the result in a wider frame |
-| 7 | Broader perspective | 2–3 sentences | Optional | Accessible to any scientist; presence raises the word ceiling |
+| 1 | Giới thiệu lĩnh vực | 1–2 câu | Có | Nhà khoa học ở bất kỳ ngành nào cũng hiểu được |
+| 2 | Bối cảnh chi tiết | 2–3 câu | Có | Nhà khoa học ở các ngành liên quan hiểu được |
+| 3 | Nêu vấn đề | 1 câu | Có | Nêu vấn đề chung mà nghiên cứu này giải quyết |
+| 4 | Kết quả chính | 1 câu | Có | Mở bằng "Here we show" hoặc tương đương |
+| 5 | Kết quả so với nhận thức trước | 2–3 câu | Có | Nói kết quả cho thấy điều gì so với điều người ta từng nghĩ |
+| 6 | Bối cảnh chung | 1–2 câu | Có | Đặt kết quả vào khung rộng hơn |
+| 7 | Góc nhìn rộng hơn | 2–3 câu | Tùy chọn | Nhà khoa học nào cũng tiếp cận được; nếu có thì nâng mức số từ tối đa |
 
-**Step 3 — Check inventory and order.**
+**Bước 3 — Kiểm tra danh mục và thứ tự.**
 
-Report each required move that is absent, and each move that appears out of
-sequence. These are the two failure modes that structural review exists to catch,
-and they are distinct in both kind and severity: a missing move means the paragraph
-does not contain a piece of information the reader needs, and is CRITICAL; a move
-present but out of sequence means the information is all there in an order that
-makes it harder to follow, and is MAJOR. An abstract can fail either way — all
-seven moves scrambled, or five moves in perfect order — and the second is the more
-serious problem, because no amount of reordering fixes a result that was never
-stated.
+Báo cáo mỗi bước bắt buộc bị thiếu, và mỗi bước xuất hiện sai trình tự. Đây là
+hai kiểu thất bại mà rà soát cấu trúc tồn tại để bắt, và chúng khác nhau cả về
+bản chất lẫn mức độ: thiếu một bước nghĩa là đoạn văn không chứa một mẩu thông tin
+người đọc cần, và là CRITICAL; một bước có mặt nhưng sai trình tự nghĩa là thông
+tin có đủ nhưng theo thứ tự khó theo dõi hơn, và là MAJOR. Một bản tóm tắt có thể
+hỏng theo cả hai cách — đủ bảy bước nhưng xáo trộn, hoặc năm bước theo đúng thứ
+tự — và cách thứ hai nghiêm trọng hơn, vì sắp xếp lại bao nhiêu cũng không sửa
+được một kết quả chưa bao giờ được nêu.
 
-Move 4 gets its own check because it is the one authors most often omit. Verify that
-an explicit result-claim marker is present — "Here we show," "We found," "We
-demonstrate," "We report." An abstract that describes what was studied but never
-states what was found has no move 4, however many sentences sit in that position.
+Bước 4 được kiểm tra riêng vì đây là bước tác giả hay bỏ sót nhất. Xác minh rằng
+có một dấu hiệu khẳng định kết quả rõ ràng — "Here we show", "We found", "We
+demonstrate", "We report". Một bản tóm tắt mô tả những gì đã nghiên cứu nhưng
+không bao giờ nói đã tìm ra gì thì không có bước 4, dù có bao nhiêu câu nằm ở vị
+trí đó.
 
-**Step 4 — Check budgets.**
+**Bước 4 — Kiểm tra ngân sách.**
 
-Report per-move sentence counts against the budget table, and the total word count
-against the active target. Over-budget moves usually indicate the background has
-crowded out the result; under-budget moves usually indicate a move is nominally
-present but doing no work.
+Báo cáo số câu của từng bước so với bảng ngân sách, và tổng số từ so với mục tiêu
+đang áp dụng. Bước vượt ngân sách thường cho thấy phần bối cảnh đã lấn át kết
+quả; bước dưới ngân sách thường cho thấy bước đó có mặt trên danh nghĩa nhưng
+không làm việc gì.
 
-**Step 5 — Apply the essentiality test to numbers, units, and abbreviations.**
+**Bước 5 — Áp dụng phép thử tính thiết yếu cho số liệu, đơn vị và chữ viết tắt.**
 
-Nature instructs authors to avoid numbers, abbreviations, acronyms, and measurements
-unless essential. This is not a prohibition but a relevance filter, and the test is
-whether the quantity *is itself the finding*.
+Nature hướng dẫn tác giả tránh số liệu, chữ viết tắt, từ viết tắt và số đo trừ
+khi thiết yếu. Đây không phải lệnh cấm mà là một bộ lọc mức liên quan, và phép
+thử là liệu đại lượng đó *tự nó có phải là phát hiện* hay không.
 
-- Passes: a measured rate that constitutes the result being reported, where the
-  magnitude is the point and paraphrase would lose it.
-- Fails: sample sizes, dimensionless-group values, tolerances, grid counts, p-values,
-  and any number belonging to moves 1–3, where the reader outside the field cannot
-  yet interpret it.
+- Đạt: một tốc độ đo được chính là kết quả đang báo cáo, khi độ lớn là điểm
+  mấu chốt và diễn đạt lại sẽ làm mất nó.
+- Không đạt: cỡ mẫu, giá trị các nhóm không thứ nguyên, dung sai, số ô lưới,
+  giá trị p, và mọi con số thuộc bước 1–3, nơi người đọc ngoài ngành chưa thể
+  hiểu được nó.
 
-Flag every failing instance with a concrete revision that either cuts the number or
-converts it to a qualitative statement.
+Đánh dấu mọi trường hợp không đạt kèm một câu sửa cụ thể, hoặc cắt con số, hoặc
+chuyển nó thành một nhận định định tính.
 
-**Step 6 — Accessibility approximation (advisory).**
+**Bước 6 — Ước lượng khả năng tiếp cận (tham khảo).**
 
-Nature's requirement that moves 1–2 be comprehensible to a scientist in any
-discipline cannot be verified mechanically, and this pass does not pretend to. What
-it can do is surface the specific terms most likely to cost an outside reader:
+Yêu cầu của Nature rằng bước 1–2 phải dễ hiểu với nhà khoa học ở bất kỳ ngành nào
+không thể xác minh một cách máy móc, và lượt này không giả vờ làm được. Điều nó
+làm được là chỉ ra những thuật ngữ cụ thể dễ làm khó người đọc ngoài ngành nhất:
 
-- Technical nouns appearing in moves 1–2 that are not defined in the paragraph and
-  are not general-science vocabulary.
-- Terms whose first appearance anywhere in the paper is in the summary paragraph.
-- Named methods, instruments, model systems, or governing equations used without
-  a gloss.
+- Danh từ kỹ thuật xuất hiện ở bước 1–2 mà không được định nghĩa trong đoạn và
+  không thuộc từ vựng khoa học phổ thông.
+- Thuật ngữ mà lần xuất hiện đầu tiên trong cả bài là ở đoạn tóm lược.
+- Phương pháp, thiết bị, hệ mô hình hoặc phương trình chi phối có tên riêng được
+  dùng mà không có lời giải thích.
 
-Report these as **advisory notes**, not as severity-tagged findings. They are
-prompts for the author's judgment — a term that reads as impenetrable jargon to one
-reader is the standard name of the object under study to another, and the author is
-better placed to decide. Say what an outside reader would likely stumble on and
-why; do not assert that the paragraph fails.
+Báo cáo những điểm này dưới dạng **ghi chú tham khảo**, không phải phát hiện có
+gắn mức độ. Chúng là gợi ý để tác giả tự cân nhắc — một thuật ngữ đọc như biệt
+ngữ khó hiểu với người này lại là tên chuẩn của đối tượng nghiên cứu với người
+khác, và tác giả ở vị trí tốt hơn để quyết định. Nói người đọc ngoài ngành có thể
+vấp ở đâu và vì sao; đừng khẳng định đoạn văn không đạt.
 
-## Adjustments to Passes 1–4 for abstracts
+## Điều chỉnh Lượt 1–4 cho phần tóm tắt
 
-### Pass 1: Clutter
+### Lượt 1: Chữ thừa
 
-**Abstract throat-clearing — flag for deletion.** A summary paragraph is under a
-hard word budget and the reader already knows they are reading a paper. Openers
-that announce the act of writing spend words that the result statement needs:
+**Câu dạo đầu trong tóm tắt — đánh dấu để xóa.** Đoạn tóm lược bị giới hạn số từ
+chặt và người đọc đã biết họ đang đọc một bài báo. Những câu mở đầu thông báo về
+chính việc viết tiêu tốn những từ mà câu nêu kết quả cần:
 
-- "In this paper we present..." → state what you found
-- "This study investigates..." → state what you found
-- "The purpose of this work is to..." → state what you found
-- "This paper is organized as follows..." → does not belong in an abstract
+- "In this paper we present..." → nêu điều bạn đã tìm ra
+- "This study investigates..." → nêu điều bạn đã tìm ra
+- "The purpose of this work is to..." → nêu điều bạn đã tìm ra
+- "This paper is organized as follows..." → không thuộc về tóm tắt
 
-### Pass 2: Voice and verbs
+### Lượt 2: Thể và động từ
 
-**The canonical form: "Here we show."** Nature requires that the main conclusion of
-a summary paragraph be introduced by "Here we show" or its equivalent, and this is
-the clearest available instance of what this pass is trying to produce: the authors
-named as the actor, the finding stated as a direct object. The supporting forms in
-the same register are "We found," "Our results demonstrate," and "We anticipate."
-When reviewing an abstract, treat these as the target constructions rather than as
-options.
+**Dạng chuẩn: "Here we show."** Nature yêu cầu kết luận chính của đoạn tóm lược
+được dẫn vào bằng "Here we show" hoặc tương đương, và đây là ví dụ rõ nhất về điều
+lượt này hướng tới: tác giả được nêu là chủ thể, phát hiện được nêu như một tân
+ngữ trực tiếp. Các dạng hỗ trợ cùng văn phong là "We found", "Our results
+demonstrate" và "We anticipate". Khi rà soát tóm tắt, coi đây là cấu trúc đích
+chứ không phải lựa chọn.
 
-One more case where passive voice is acceptable:
+Thêm một trường hợp thể bị động chấp nhận được:
 
-- **Field-level background statements**, where the actor is the discipline rather
-  than the authors. The opening moves of a summary paragraph are legitimately
-  passive: "mitotic spindles are assembled by motor proteins" describes settled
-  knowledge, not something the authors did. Do not flag passive constructions in
-  the introduction and background moves of an abstract; the voice should shift to
-  first-person active at the result statement and stay there.
+- **Câu bối cảnh ở cấp độ ngành**, nơi chủ thể là cả ngành chứ không phải tác giả.
+  Các bước mở đầu của đoạn tóm lược có thể dùng bị động một cách chính đáng:
+  "mitotic spindles are assembled by motor proteins" mô tả tri thức đã ổn định,
+  không phải việc tác giả làm. Không đánh dấu cấu trúc bị động ở bước giới thiệu
+  và bối cảnh của tóm tắt; giọng văn nên chuyển sang chủ động ngôi thứ nhất ở câu
+  nêu kết quả và giữ nguyên từ đó.
 
-### Pass 3: Sentence length variation
+### Lượt 3: Thay đổi độ dài câu
 
-Do **not** apply this check to a summary paragraph. A well-formed abstract is a
-compressed sequence of declaratives under a hard word budget; uniformity there is
-the correct form, not a defect, and flagging it manufactures findings the author
-should ignore.
+**Không** áp dụng phép kiểm tra này cho đoạn tóm lược. Một bản tóm tắt tốt là
+chuỗi câu trần thuật cô đọng dưới giới hạn số từ chặt; sự đồng đều ở đó là hình
+thức đúng, không phải khuyết điểm, và đánh dấu nó chỉ tạo ra những phát hiện mà
+tác giả nên bỏ qua.
 
-Skip the Pass 3 paragraph-structure checks (topic sentence, one main idea,
-logical flow) for a summary paragraph as well: Pass 6 judges its structure
-against the sequence of moves, and the two would give conflicting advice. The
-sentence-level checks in Pass 3 still apply.
+Cũng bỏ qua các kiểm tra cấu trúc đoạn của Lượt 3 (câu chủ đề, một ý chính, mạch
+logic) cho đoạn tóm lược: Lượt 6 đánh giá cấu trúc của nó theo trình tự các bước,
+và hai cách sẽ cho lời khuyên mâu thuẫn. Các kiểm tra cấp câu của Lượt 3 vẫn áp
+dụng.
 
-### Pass 4: Acronyms
+### Lượt 4: Chữ viết tắt
 
-- **In a summary paragraph, apply a stricter threshold.** Nature instructs authors
-  to avoid abbreviations and acronyms unless essential, because the paragraph is
-  written for readers outside the discipline. An acronym earns its place in an
-  abstract only if spelling the term out would cost more words than the acronym
-  saves, or if the acronym is more widely recognized than the expansion. Otherwise
-  spell it out or cut the term. See Pass 6 for the essentiality test.
+- **Với đoạn tóm lược, áp ngưỡng chặt hơn.** Nature hướng dẫn tác giả tránh chữ
+  viết tắt và từ viết tắt trừ khi thiết yếu, vì đoạn này viết cho người đọc ngoài
+  ngành. Một chữ viết tắt chỉ xứng đáng có mặt trong tóm tắt nếu viết đầy đủ tốn
+  nhiều từ hơn số từ chữ viết tắt tiết kiệm được, hoặc nếu chữ viết tắt được biết
+  đến rộng rãi hơn dạng đầy đủ. Nếu không, viết đầy đủ hoặc cắt thuật ngữ. Xem
+  Lượt 6 cho phép thử tính thiết yếu.
 
-## Severity for Pass 6 findings
+## Mức độ cho phát hiện ở Lượt 6
 
-- **CRITICAL:** a required move that is missing entirely. A missing move is
-  CRITICAL even when every sentence present is clear, because the paragraph
-  omits information the reader needs and no edit to the surviving text supplies
-  it. The commonest instance is an abstract with no result statement: it
-  describes what was studied and never says what was found, and it fails in
-  front of an editor before it reaches a reviewer.
-- **MAJOR:** moves present but out of sequence, word count over the active
-  ceiling, a sentence budget missed by more than one, or a non-essential number
-  or acronym in moves 1–3. These are ordering and proportion problems — the
-  information is all there, and the fix is rearrangement or compression rather
-  than new material.
-- **MINOR:** a sentence budget missed by one.
+- **CRITICAL:** một bước bắt buộc bị thiếu hoàn toàn. Thiếu một bước là CRITICAL
+  kể cả khi mọi câu hiện có đều rõ, vì đoạn văn bỏ sót thông tin người đọc cần và
+  không chỉnh sửa nào trên phần văn bản còn lại bù được. Trường hợp phổ biến nhất
+  là bản tóm tắt không có câu nêu kết quả: nó mô tả những gì đã nghiên cứu mà
+  không bao giờ nói đã tìm ra gì, và nó thất bại trước mắt biên tập viên trước khi
+  đến tay người phản biện.
+- **MAJOR:** các bước có mặt nhưng sai trình tự, số từ vượt mức tối đa đang áp
+  dụng, ngân sách câu lệch quá một câu, hoặc một con số hay chữ viết tắt không
+  thiết yếu ở bước 1–3. Đây là vấn đề về thứ tự và tỷ lệ — thông tin có đủ, và
+  cách sửa là sắp xếp lại hoặc cô đọng chứ không phải thêm nội dung mới.
+- **MINOR:** ngân sách câu lệch đúng một câu.
 
-Accessibility notes from Step 6 carry no severity tag. They are advisory and are
-reported in their own subsection.
+Ghi chú về khả năng tiếp cận ở Bước 6 không gắn mức độ. Chúng mang tính tham khảo
+và được báo cáo trong mục riêng.
 
-## Output format for abstracts
+## Định dạng báo cáo cho tóm tắt
 
-In a full or section review, the Pass 6 section of the report holds: the active
-parameters (venue, word target, ceiling, citation policy); the move-tagged
-rendering; missing moves, out-of-order moves, budget overruns, and non-essential
-numbers and abbreviations, each with original text, suggested revision,
-rationale, and severity; and the accessibility notes, advisory and untagged.
+Trong rà soát toàn bài hoặc từng phần, mục Lượt 6 của báo cáo gồm: các tham số áp
+dụng (nơi đăng, số từ mục tiêu, mức tối đa, chính sách trích dẫn); bản trình bày
+có gắn nhãn bước; các bước thiếu, bước sai thứ tự, vượt ngân sách, và số liệu cùng
+chữ viết tắt không thiết yếu, mỗi mục kèm nguyên văn, câu sửa đề xuất, lý do và
+mức độ; và các ghi chú về khả năng tiếp cận, mang tính tham khảo và không gắn mức
+độ.
 
-### Move-tagged rendering (Pass 6 artifact)
+### Bản trình bày gắn nhãn bước (sản phẩm của Lượt 6)
 
-Before listing Pass 6 findings, reproduce the summary paragraph with every sentence
-prefixed by its assigned move. This makes the structure visible at a glance and lets
-the author see a missing or misplaced move rather than only reading about it:
+Trước khi liệt kê phát hiện ở Lượt 6, chép lại đoạn tóm lược với mỗi câu có tiền
+tố là bước đã được gán. Cách này làm cấu trúc hiện ra ngay và giúp tác giả nhìn
+thấy bước bị thiếu hoặc đặt sai chỗ thay vì chỉ đọc về nó:
 
 ```
 [1 Field intro]        During cell division, mitotic spindles are assembled by
@@ -213,19 +212,20 @@ the author see a missing or misplaced move rather than only reading about it:
 [6 General context]    Our results demonstrate how members of the kinesin-5 family
                        are likely to function in mitosis ...
 [7 Broader]            We anticipate our assay to be a starting point for ...
-[— unassigned]         [any sentence that fits no move]
+[— unassigned]         [câu nào không thuộc bước nào]
 
-Moves present: 1 2 3 4 5 6 7 — in order
-Sentence budget: 1/2 ✓  3/3 ✓  1/1 ✓  1/1 ✓  3/3 ✓  1/2 ✓  3/3 ✓
-Word count: 250 (target 200; ceiling 300, move 7 present)
+Các bước có mặt: 1 2 3 4 5 6 7 — đúng thứ tự
+Ngân sách câu: 1/2 ✓  3/3 ✓  1/1 ✓  1/1 ✓  3/3 ✓  1/2 ✓  3/3 ✓
+Số từ: 250 (mục tiêu 200; tối đa 300, có bước 7)
 ```
 
-Mark move 4 with a check only when an explicit result-claim marker is present.
+Chỉ đánh dấu tích cho bước 4 khi có dấu hiệu khẳng định kết quả rõ ràng.
 
-### Output order in abstract-review mode
+### Thứ tự báo cáo ở chế độ abstract-review
 
-Lead with the active parameters and the move-tagged rendering, then report Pass 6
-findings, then the abstract-scoped findings from Passes 1, 2, and 4. Structure comes
-first because a missing move usually makes sentence-level edits to the surrounding
-text moot — there is no point polishing a background move that needs to be cut to
-make room for a result statement. Close with the accessibility notes.
+Mở đầu bằng các tham số áp dụng và bản trình bày gắn nhãn bước, sau đó báo cáo
+phát hiện ở Lượt 6, rồi đến các phát hiện của Lượt 1, 2 và 4 trong phạm vi tóm
+tắt. Cấu trúc đi trước vì một bước bị thiếu thường khiến các chỉnh sửa cấp câu ở
+phần văn bản xung quanh trở nên vô nghĩa — chẳng ích gì khi trau chuốt một bước
+bối cảnh cần bị cắt để nhường chỗ cho câu nêu kết quả. Kết thúc bằng các ghi chú
+về khả năng tiếp cận.
