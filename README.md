@@ -2,7 +2,7 @@
 Tech Education Club
 Hi everybody!
 
-I like to learn and share evreything, anywhere, anytime
+I like to learn and share everything, anywhere, anytime
 
 ## Tài liệu học tập
 
