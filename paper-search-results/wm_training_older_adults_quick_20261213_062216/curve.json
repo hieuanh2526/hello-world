@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-13T06:24:06.982778",
+  "papers_evaluated": 40,
+  "highly_relevant_count": 5,
+  "n_total_estimate": 6.1,
+  "lambda": 0.04236,
+  "coverage_estimate": 0.816,
+  "ci_lower": 0.664,
+  "ci_upper": 0.969,
+  "method": "sample_coverage",
+  "relevance_band": 7,
+  "occasions": 2,
+  "fit_failed": false
+}

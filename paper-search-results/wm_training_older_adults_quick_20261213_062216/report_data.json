@@ -1,0 +1,2048 @@
+{
+  "metadata": {
+    "search_id": "wm_training_older_adults_quick_20261213_062216",
+    "query": "Quick tier test: working memory training in older adults (sources: OpenAlex, PubMed, CrossRef only)",
+    "original_user_query": "Quick tier test: working memory training in older adults (sources: OpenAlex, PubMed, CrossRef only)",
+    "search_topic": "working memory training in older adults",
+    "display_title": "Working Memory Training in Older Adults: Near-Transfer Gains and Contested Far Transfer",
+    "language": "en",
+    "tier": "quick",
+    "wall_clock_total_s": 32.0,
+    "papers_evaluated": 40,
+    "papers_in_kg": 40,
+    "highly_relevant_count": 5,
+    "closely_related_count": 16,
+    "coverage_estimate": 0.816,
+    "coverage_ci": [
+      0.664,
+      0.969
+    ],
+    "coverage_method": "sample_coverage",
+    "generated_at": "2026-12-13T06:24:41.304674",
+    "skill_version": "paper-search-pro/2.5.0",
+    "stop_reason": null
+  },
+  "chart_data": {
+    "publication_year": {
+      "bins": [
+        {
+          "year": 2010,
+          "total": 1,
+          "highly_relevant": 1
+        },
+        {
+          "year": 2011,
+          "total": 1,
+          "highly_relevant": 0
+        },
+        {
+          "year": 2012,
+          "total": 4,
+          "highly_relevant": 1
+        },
+        {
+          "year": 2013,
+          "total": 3,
+          "highly_relevant": 0
+        },
+        {
+          "year": 2014,
+          "total": 2,
+          "highly_relevant": 2
+        },
+        {
+          "year": 2015,
+          "total": 0,
+          "highly_relevant": 0
+        },
+        {
+          "year": 2016,
+          "total": 1,
+          "highly_relevant": 0
+        },
+        {
+          "year": 2017,
+          "total": 4,
+          "highly_relevant": 0
+        },
+        {
+          "year": 2018,
+          "total": 1,
+          "highly_relevant": 0
+        },
+        {
+          "year": 2019,
+          "total": 2,
+          "highly_relevant": 1
+        },
+        {
+          "year": 2020,
+          "total": 0,
+          "highly_relevant": 0
+        },
+        {
+          "year": 2021,
+          "total": 2,
+          "highly_relevant": 0
+        },
+        {
+          "year": 2022,
+          "total": 0,
+          "highly_relevant": 0
+        },
+        {
+          "year": 2023,
+          "total": 0,
+          "highly_relevant": 0
+        },
+        {
+          "year": 2024,
+          "total": 1,
+          "highly_relevant": 0
+        },
+        {
+          "year": 2025,
+          "total": 1,
+          "highly_relevant": 0
+        },
+        {
+          "year": 2026,
+          "total": 17,
+          "highly_relevant": 0
+        }
+      ],
+      "year_min": 2010,
+      "year_max": 2026,
+      "pool": {
+        "count": 1520,
+        "year_min": 2025,
+        "year_max": 2026
+      }
+    },
+    "relevance_score": {
+      "bins": [
+        {
+          "rcs": 0,
+          "count": 0
+        },
+        {
+          "rcs": 1,
+          "count": 0
+        },
+        {
+          "rcs": 2,
+          "count": 2
+        },
+        {
+          "rcs": 3,
+          "count": 9
+        },
+        {
+          "rcs": 4,
+          "count": 8
+        },
+        {
+          "rcs": 5,
+          "count": 8
+        },
+        {
+          "rcs": 6,
+          "count": 8
+        },
+        {
+          "rcs": 7,
+          "count": 3
+        },
+        {
+          "rcs": 8,
+          "count": 1
+        },
+        {
+          "rcs": 9,
+          "count": 1
+        },
+        {
+          "rcs": 10,
+          "count": 0
+        }
+      ],
+      "mean": 4.72,
+      "ci_low": 4.22,
+      "ci_high": 5.23,
+      "n": 40
+    },
+    "discovery_curve": {
+      "points": [
+        {
+          "n": 40,
+          "y": 5
+        }
+      ],
+      "tau": 23.63,
+      "coverage_estimate": 0.816,
+      "ci_low": 0.664,
+      "ci_high": 0.969,
+      "estimated_total_relevant": 6.1,
+      "method": "sample_coverage",
+      "summary": "Estimated to have found about 5 relevant papers, approximately 82% of the relevant set (95% CI: 66-97%)."
+    },
+    "citation_network": {
+      "nodes": [
+        {
+          "id": "10.1177/0956797614548725",
+          "title": "Making Working Memory Work: A Meta-Analysis of Executive-Control and Working Memory Training in Older Adults",
+          "authors_short": "Julia Karbach, Paul Verhaeghen",
+          "year": 2014,
+          "venue": "Psychological Science",
+          "rcs": 9,
+          "citation_count": 707,
+          "doi_url": "https://doi.org/10.1177/0956797614548725",
+          "is_seed": false
+        },
+        {
+          "id": "10.1037/a0020683",
+          "title": "Working memory training in older adults: Evidence of transfer and maintenance effects.",
+          "authors_short": "Erika Borella, Barbara Carretti, Francesco Riboldi, & Rossana De Béni",
+          "year": 2010,
+          "venue": "Psychology and Aging",
+          "rcs": 8,
+          "citation_count": 401,
+          "doi_url": "https://doi.org/10.1037/a0020683",
+          "is_seed": false
+        },
+        {
+          "id": "10.1037/a0032982",
+          "title": "Working memory training and transfer in older adults: Effects of age, baseline performance, and training gains.",
+          "authors_short": "Katharina Zinke et al.",
+          "year": 2014,
+          "venue": "Developmental Psychology",
+          "rcs": 7,
+          "citation_count": 297,
+          "doi_url": "https://doi.org/10.1037/a0032982",
+          "is_seed": false
+        },
+        {
+          "id": "10.3758/s13421-012-0280-7",
+          "title": "Effects of working memory training in young and old adults",
+          "authors_short": "Claudia C. von Bastian, Nicolas Langer, Lutz Jäncke, & Klaus Oberauer",
+          "year": 2012,
+          "venue": "Memory & Cognition",
+          "rcs": 7,
+          "citation_count": 132,
+          "doi_url": "https://doi.org/10.3758/s13421-012-0280-7",
+          "is_seed": false
+        },
+        {
+          "id": "10.1016/j.intell.2019.101386",
+          "title": "Working memory training does not enhance older adults' cognitive skills: A comprehensive meta-analysis",
+          "authors_short": "Giovanni Sala et al.",
+          "year": 2019,
+          "venue": "Intelligence",
+          "rcs": 7,
+          "citation_count": 75,
+          "doi_url": "https://doi.org/10.1016/j.intell.2019.101386",
+          "is_seed": false
+        },
+        {
+          "id": "10.1016/j.brs.2016.04.001",
+          "title": "Older Adults Improve on Everyday Tasks after Working Memory Training and Neurostimulation",
+          "authors_short": "Jaclyn A. Stephens, Marian E. Berryhill",
+          "year": 2016,
+          "venue": "Brain stimulation",
+          "rcs": 6,
+          "citation_count": 146,
+          "doi_url": "https://doi.org/10.1016/j.brs.2016.04.001",
+          "is_seed": false
+        },
+        {
+          "id": "10.1177/0956797617698139",
+          "title": "Direct-Current Stimulation Does Little to Improve the Outcome of Working Memory Training in Older Adults",
+          "authors_short": "Jonna Nilsson, Alexander V. Lebedev, Anders Rydström, & Martin Lövdén",
+          "year": 2017,
+          "venue": "Psychological Science",
+          "rcs": 6,
+          "citation_count": 130,
+          "doi_url": "https://doi.org/10.1177/0956797617698139",
+          "is_seed": false
+        },
+        {
+          "id": "10.1002/gps.3859",
+          "title": "Gains in language comprehension relating to working memory training in healthy older adults",
+          "authors_short": "Barbara Carretti, Erika Borella, Michela Zavagnin, & Rossana De Béni",
+          "year": 2012,
+          "venue": "International Journal of Geriatric Psychiatry",
+          "rcs": 6,
+          "citation_count": 120,
+          "doi_url": "https://doi.org/10.1002/gps.3859",
+          "is_seed": false
+        },
+        {
+          "id": "10.3389/fnagi.2017.00039",
+          "title": "Comparison of Cognitive Change after Working Memory Training and Logic and Planning Training in Healthy Older Adults",
+          "authors_short": "Vina M. Goghari, Linette Lawlor‐Savage",
+          "year": 2017,
+          "venue": "Frontiers in Aging Neuroscience",
+          "rcs": 6,
+          "citation_count": 45,
+          "doi_url": "https://doi.org/10.3389/fnagi.2017.00039",
+          "is_seed": false
+        },
+        {
+          "id": "10.1002/hbm.25337",
+          "title": "Age differences in functional network reconfiguration with working memory training",
+          "authors_short": "Alexandru D. Iordan et al.",
+          "year": 2021,
+          "venue": "Human Brain Mapping",
+          "rcs": 6,
+          "citation_count": 28,
+          "doi_url": "https://doi.org/10.1002/hbm.25337",
+          "is_seed": false
+        },
+        {
+          "id": "10.1016/j.bbr.2026.116351",
+          "title": "Working memory training in older adults: Load- and phase-dependent changes in brain activation",
+          "authors_short": "Samantha Maltezos et al.",
+          "year": 2026,
+          "venue": "Behavioural Brain Research",
+          "rcs": 6,
+          "citation_count": 0,
+          "doi_url": "https://doi.org/10.1016/j.bbr.2026.116351",
+          "is_seed": false
+        },
+        {
+          "id": "10.3390/jintelligence14070124",
+          "title": "Cognitive and Psychological Transfer Effects of Length-Dependent Working Memory Training in Healthy Older Adults",
+          "authors_short": "Caterina Padulo et al.",
+          "year": 2026,
+          "venue": "Journal of Intelligence",
+          "rcs": 6,
+          "citation_count": 0,
+          "doi_url": "https://doi.org/10.3390/jintelligence14070124",
+          "is_seed": false
+        },
+        {
+          "id": "10.21203/rs.3.rs-9156758/v1",
+          "title": "The Role of Inhibitory Control in Moderating Working Memory Training Transfer: Evidence from a Preregistered Trial with Older Adults",
+          "authors_short": "Anja Pahor, Morgan Gomez, Susanne M. Jaeggi, & Aaron R. Seitz",
+          "year": 2026,
+          "venue": "Research Square",
+          "rcs": 6,
+          "citation_count": 0,
+          "doi_url": "https://doi.org/10.21203/rs.3.rs-9156758/v1",
+          "is_seed": false
+        },
+        {
+          "id": "10.1037/a0027473",
+          "title": "Is working memory training effective?",
+          "authors_short": "Zach Shipstead, Thomas S. Redick, & Randall W Engle",
+          "year": 2012,
+          "venue": "Psychological Bulletin",
+          "rcs": 5,
+          "citation_count": 1314,
+          "doi_url": "https://doi.org/10.1037/a0027473",
+          "is_seed": false
+        },
+        {
+          "id": "10.3758/s13423-016-1217-0",
+          "title": "Working memory training revisited: A multi-level meta-analysis of n-back training studies",
+          "authors_short": "Anna Soveri et al.",
+          "year": 2017,
+          "venue": "Psychonomic Bulletin & Review",
+          "rcs": 5,
+          "citation_count": 422,
+          "doi_url": "https://doi.org/10.3758/s13423-016-1217-0",
+          "is_seed": false
+        },
+        {
+          "id": "10.1016/j.jml.2018.10.003",
+          "title": "Working memory training involves learning new skills",
+          "authors_short": "Susan Elizabeth Gathercole, Darren Lee Dunning, Joni Holmes, & Dennis Graham Norris",
+          "year": 2018,
+          "venue": "Journal of Memory and Language",
+          "rcs": 5,
+          "citation_count": 285,
+          "doi_url": "https://doi.org/10.1016/j.jml.2018.10.003",
+          "is_seed": false
+        },
+        {
+          "id": "10.3389/fnhum.2021.605213",
+          "title": "Working Memory Training Effects on White Matter Integrity in Young and Older Adults",
+          "authors_short": "Sabine Dziemian et al.",
+          "year": 2021,
+          "venue": "Frontiers in Human Neuroscience",
+          "rcs": 5,
+          "citation_count": 33,
+          "doi_url": "https://doi.org/10.3389/fnhum.2021.605213",
+          "is_seed": false
+        },
+        {
+          "id": "10.3758/s13415-026-01408-2",
+          "title": "Boosting brainpower in ageing: Task-specific and transfer effects of tDCS-enhanced working memory training",
+          "authors_short": "Esteban León-Correa et al.",
+          "year": 2026,
+          "venue": "Cognitive Affective & Behavioral Neuroscience",
+          "rcs": 5,
+          "citation_count": 1,
+          "doi_url": "https://doi.org/10.3758/s13415-026-01408-2",
+          "is_seed": false
+        },
+        {
+          "id": "W7167311046",
+          "title": "Predicting Working Memory Training Gain in Younger and Older Adults: An Individual Differences Approach",
+          "authors_short": "Susanne M. Jaeggi, Rachel N. Smith-Peirce, & Q B Do",
+          "year": 2026,
+          "venue": "OSF Preprints (OSF Preprints)",
+          "rcs": 5,
+          "citation_count": 0,
+          "doi_url": null,
+          "is_seed": false
+        },
+        {
+          "id": "10.3390/brainsci16080865",
+          "title": "Feasibility of Gamified EEG Neurofeedback Combined with Adaptive Working-Memory Training in Older Adults: A Pilot Study",
+          "authors_short": "Ping-Chen Tsai, Kea-Tiong Tang, Asangaedem Akpan, & Heba Lakany",
+          "year": 2026,
+          "venue": "Brain Sciences",
+          "rcs": 5,
+          "citation_count": 0,
+          "doi_url": "https://doi.org/10.3390/brainsci16080865",
+          "is_seed": false
+        },
+        {
+          "id": "10.17605/osf.io/kp3xf",
+          "title": "Working memory training and its transfer to space-time perception in typical aging adults: a mnemonic mediation approach",
+          "authors_short": "Floryne Riedl, Quentin Hallez",
+          "year": 2026,
+          "venue": "Open Science Framework",
+          "rcs": 5,
+          "citation_count": 0,
+          "doi_url": "https://doi.org/10.17605/osf.io/kp3xf",
+          "is_seed": false
+        },
+        {
+          "id": "10.1037/a0029082",
+          "title": "No evidence of intelligence improvement after working memory training: A randomized, placebo-controlled study.",
+          "authors_short": "Thomas S. Redick et al.",
+          "year": 2013,
+          "venue": "Journal of Experimental Psychology General",
+          "rcs": 4,
+          "citation_count": 765,
+          "doi_url": "https://doi.org/10.1037/a0029082",
+          "is_seed": false
+        },
+        {
+          "id": "10.1525/collabra.203",
+          "title": "Near and Far Transfer in Cognitive Training: A Second-Order Meta-Analysis",
+          "authors_short": "Giovanni Sala et al.",
+          "year": 2019,
+          "venue": "Collabra Psychology",
+          "rcs": 4,
+          "citation_count": 360,
+          "doi_url": "https://doi.org/10.1525/collabra.203",
+          "is_seed": false
+        },
+        {
+          "id": "10.1038/s41746-026-02478-9",
+          "title": "Meta-analysis of computerised working memory training: behavioural gains, training parameters, transfer mechanisms, and neural correlates",
+          "authors_short": "Geng Li, Yang Liu, & Antao Chen Antao Chen",
+          "year": 2026,
+          "venue": "npj Digital Medicine",
+          "rcs": 4,
+          "citation_count": 5,
+          "doi_url": "https://doi.org/10.1038/s41746-026-02478-9",
+          "is_seed": false
+        },
+        {
+          "id": "W7250489495",
+          "title": "Cognitive enhancement in aging: the benefits of a working memory training for typically-aging older adults.",
+          "authors_short": "CAMILLA LEROSE",
+          "year": 2024,
+          "venue": "Padova Digital University Archive (Ateneo di Padova)",
+          "rcs": 4,
+          "citation_count": 0,
+          "doi_url": null,
+          "is_seed": false
+        },
+        {
+          "id": "10.12677/ap.2025.157419",
+          "title": "Research Progress on Working Memory Training for the Elderly",
+          "authors_short": "翠仪 颜",
+          "year": 2025,
+          "venue": "Advances in Psychology",
+          "rcs": 4,
+          "citation_count": 0,
+          "doi_url": "https://doi.org/10.12677/ap.2025.157419",
+          "is_seed": false
+        },
+        {
+          "id": "10.25365/thesis.82522",
+          "title": "Development and evaluation of a cognitive training application for older adults",
+          "authors_short": "Yujin Choi",
+          "year": 2026,
+          "venue": "University of Vienna",
+          "rcs": 4,
+          "citation_count": 0,
+          "doi_url": "https://doi.org/10.25365/thesis.82522",
+          "is_seed": false
+        },
+        {
+          "id": "10.21203/rs.3.rs-9616028/v1",
+          "title": "Working Memory Training Across the Senses: A Systematic Review",
+          "authors_short": "William Fredborg, Nira Cedrés, & Jonas Olofsson",
+          "year": 2026,
+          "venue": "Research Square",
+          "rcs": 4,
+          "citation_count": 0,
+          "doi_url": "https://doi.org/10.21203/rs.3.rs-9616028/v1",
+          "is_seed": false
+        },
+        {
+          "id": "10.21203/rs.3.rs-8354945/v1",
+          "title": "Group-Based Cognitive Training in Non-WEIRD Older Adults",
+          "authors_short": "Anat Mulla Haj et al.",
+          "year": 2026,
+          "venue": "Research Square",
+          "rcs": 4,
+          "citation_count": 0,
+          "doi_url": "https://doi.org/10.21203/rs.3.rs-8354945/v1",
+          "is_seed": false
+        },
+        {
+          "id": "10.1177/0956797613492984",
+          "title": "Working Memory Training May Increase Working Memory Capacity but Not Fluid Intelligence",
+          "authors_short": "Tyler L. Harrison et al.",
+          "year": 2013,
+          "venue": "Psychological Science",
+          "rcs": 3,
+          "citation_count": 379,
+          "doi_url": "https://doi.org/10.1177/0956797613492984",
+          "is_seed": false
+        },
+        {
+          "id": "10.1037/dev0000265",
+          "title": "Working memory training in typically developing children: A meta-analysis of the available evidence.",
+          "authors_short": "Giovanni Sala, Fernand R. Gobet",
+          "year": 2017,
+          "venue": "Developmental Psychology",
+          "rcs": 3,
+          "citation_count": 285,
+          "doi_url": "https://doi.org/10.1037/dev0000265",
+          "is_seed": false
+        },
+        {
+          "id": "10.1371/journal.pone.0063614",
+          "title": "Failure of Working Memory Training to Enhance Cognition or Intelligence",
+          "authors_short": "Todd W. Thompson et al.",
+          "year": 2013,
+          "venue": "PLoS ONE",
+          "rcs": 3,
+          "citation_count": 265,
+          "doi_url": "https://doi.org/10.1371/journal.pone.0063614",
+          "is_seed": false
+        },
+        {
+          "id": "10.1371/journal.pone.0024372",
+          "title": "Extending Brain-Training to the Affective Domain: Increasing Cognitive and Affective Executive Control through Emotional Working Memory Training",
+          "authors_short": "Susanne Schweizer, Adam Hampshire, & Tim Dalgleish",
+          "year": 2011,
+          "venue": "PLoS ONE",
+          "rcs": 3,
+          "citation_count": 245,
+          "doi_url": "https://doi.org/10.1371/journal.pone.0024372",
+          "is_seed": false
+        },
+        {
+          "id": "10.3758/s13423-025-02773-8",
+          "title": "Broad and sustained transfer effects of executive n-back working memory training",
+          "authors_short": "Dan-Yi Cao et al.",
+          "year": 2026,
+          "venue": "Psychonomic Bulletin & Review",
+          "rcs": 3,
+          "citation_count": 1,
+          "doi_url": "https://doi.org/10.3758/s13423-025-02773-8",
+          "is_seed": false
+        },
+        {
+          "id": "10.1016/b978-0-443-44982-6.00013-2",
+          "title": "Working memory training",
+          "authors_short": "Christos Constantinidis",
+          "year": 2026,
+          "venue": "Elsevier eBooks",
+          "rcs": 3,
+          "citation_count": 0,
+          "doi_url": "https://doi.org/10.1016/b978-0-443-44982-6.00013-2",
+          "is_seed": false
+        },
+        {
+          "id": "W7152939414",
+          "title": "Transferable working memory training via diverse tasks and bridging",
+          "authors_short": "Gangyao Yang",
+          "year": 2026,
+          "venue": "OSF Preprints (OSF Preprints)",
+          "rcs": 3,
+          "citation_count": 0,
+          "doi_url": null,
+          "is_seed": false
+        },
+        {
+          "id": "10.6092/unibo/amsacta/8864",
+          "title": "Dataset about Cognitive Training of Planning Skills in Older Adults",
+          "authors_short": "Mauro Gáspari, Sara Zuppiroli",
+          "year": 2026,
+          "venue": null,
+          "rcs": 3,
+          "citation_count": 0,
+          "doi_url": "https://doi.org/10.6092/unibo/amsacta/8864",
+          "is_seed": false
+        },
+        {
+          "id": "10.69849/p68tjv62",
+          "title": "A realidade virtual no treinamento físico e cognitivo de idosos: uma revisão sistemática.",
+          "authors_short": "Camila Brito de Souza, Rosana Pimenta Carvalho de Souza, & Solange Ferreira Tavares",
+          "year": 2026,
+          "venue": "Revista fisio&terapia",
+          "rcs": 3,
+          "citation_count": 0,
+          "doi_url": "https://doi.org/10.69849/p68tjv62",
+          "is_seed": false
+        },
+        {
+          "id": "10.1016/j.intell.2012.07.004",
+          "title": "Working memory training does not improve intelligence in healthy young adults",
+          "authors_short": "Weng-Tink Chooi, Lee A. Thompson",
+          "year": 2012,
+          "venue": "Intelligence",
+          "rcs": 2,
+          "citation_count": 257,
+          "doi_url": "https://doi.org/10.1016/j.intell.2012.07.004",
+          "is_seed": false
+        },
+        {
+          "id": "10.1016/j.intell.2026.102059",
+          "title": "Differences in working memory training tasks for improving fluid intelligence in typically developing children: The mediation effect of inhibitory control",
+          "authors_short": "Yan Hong, Renlai Zhou",
+          "year": 2026,
+          "venue": "Intelligence",
+          "rcs": 2,
+          "citation_count": 0,
+          "doi_url": "https://doi.org/10.1016/j.intell.2026.102059",
+          "is_seed": false
+        }
+      ],
+      "edges": [],
+      "node_count": 40,
+      "edge_count": 0
+    },
+    "theme_treemap": {
+      "themes": [
+        {
+          "name": "Cognitive Abilities And Testing",
+          "value": 37,
+          "paper_ids": [
+            "W7250489495",
+            "10.1037/a0027473",
+            "10.12677/ap.2025.157419",
+            "10.1016/b978-0-443-44982-6.00013-2",
+            "10.1177/0956797614548725",
+            "10.1037/a0020683",
+            "10.1016/j.bbr.2026.116351",
+            "W7152939414",
+            "10.1016/j.brs.2016.04.001",
+            "10.1177/0956797613492984",
+            "W7167311046",
+            "10.1016/j.intell.2026.102059",
+            "10.1002/gps.3859",
+            "10.1371/journal.pone.0063614",
+            "10.3390/jintelligence14070124",
+            "10.3758/s13423-025-02773-8",
+            "10.1177/0956797617698139",
+            "10.1016/j.intell.2012.07.004",
+            "10.3758/s13415-026-01408-2",
+            "10.3389/fnhum.2021.605213"
+          ]
+        },
+        {
+          "name": "Cognitive Functions And Memory",
+          "value": 36,
+          "paper_ids": [
+            "W7250489495",
+            "10.1037/a0027473",
+            "10.12677/ap.2025.157419",
+            "10.1016/b978-0-443-44982-6.00013-2",
+            "10.1177/0956797614548725",
+            "10.1037/a0020683",
+            "10.1016/j.bbr.2026.116351",
+            "W7152939414",
+            "10.1016/j.brs.2016.04.001",
+            "10.1177/0956797613492984",
+            "W7167311046",
+            "10.1002/gps.3859",
+            "10.1371/journal.pone.0063614",
+            "10.3390/jintelligence14070124",
+            "10.3758/s13423-025-02773-8",
+            "10.1177/0956797617698139",
+            "10.1016/j.intell.2012.07.004",
+            "10.3758/s13415-026-01408-2",
+            "10.3389/fnhum.2021.605213",
+            "10.1037/a0029082"
+          ]
+        },
+        {
+          "name": "Working Memory Training",
+          "value": 35,
+          "paper_ids": [
+            "W7250489495",
+            "10.1037/a0027473",
+            "10.12677/ap.2025.157419",
+            "10.1016/b978-0-443-44982-6.00013-2",
+            "10.1177/0956797614548725",
+            "10.1037/a0020683",
+            "10.1016/j.bbr.2026.116351",
+            "W7152939414",
+            "10.1016/j.brs.2016.04.001",
+            "10.1177/0956797613492984",
+            "W7167311046",
+            "10.1016/j.intell.2026.102059",
+            "10.1002/gps.3859",
+            "10.1371/journal.pone.0063614",
+            "10.3390/jintelligence14070124",
+            "10.3758/s13423-025-02773-8",
+            "10.1177/0956797617698139",
+            "10.1016/j.intell.2012.07.004",
+            "10.3758/s13415-026-01408-2",
+            "10.3389/fnhum.2021.605213"
+          ]
+        },
+        {
+          "name": "Older Adults",
+          "value": 26,
+          "paper_ids": [
+            "W7250489495",
+            "10.12677/ap.2025.157419",
+            "10.1016/b978-0-443-44982-6.00013-2",
+            "10.1177/0956797614548725",
+            "10.1037/a0020683",
+            "10.1016/j.bbr.2026.116351",
+            "10.1016/j.brs.2016.04.001",
+            "W7167311046",
+            "10.1002/gps.3859",
+            "10.3390/jintelligence14070124",
+            "10.1177/0956797617698139",
+            "10.3758/s13415-026-01408-2",
+            "10.3389/fnhum.2021.605213",
+            "10.25365/thesis.82522",
+            "10.1002/hbm.25337",
+            "10.1037/a0032982",
+            "10.3390/brainsci16080865",
+            "10.3758/s13421-012-0280-7",
+            "10.21203/rs.3.rs-9156758/v1",
+            "10.1525/collabra.203"
+          ]
+        },
+        {
+          "name": "Cognitive Training",
+          "value": 22,
+          "paper_ids": [
+            "W7250489495",
+            "10.1037/a0027473",
+            "10.12677/ap.2025.157419",
+            "10.1016/b978-0-443-44982-6.00013-2",
+            "10.1177/0956797614548725",
+            "10.1016/j.bbr.2026.116351",
+            "W7152939414",
+            "10.1016/j.brs.2016.04.001",
+            "10.1177/0956797613492984",
+            "10.1002/gps.3859",
+            "10.3758/s13423-025-02773-8",
+            "10.1177/0956797617698139",
+            "10.3389/fnhum.2021.605213",
+            "10.1037/a0029082",
+            "10.25365/thesis.82522",
+            "10.21203/rs.3.rs-9616028/v1",
+            "10.1525/collabra.203",
+            "10.21203/rs.3.rs-8354945/v1",
+            "10.1016/j.intell.2019.101386",
+            "10.6092/unibo/amsacta/8864"
+          ]
+        },
+        {
+          "name": "Transfer Of Training",
+          "value": 14,
+          "paper_ids": [
+            "10.1037/a0027473",
+            "W7152939414",
+            "10.1177/0956797613492984",
+            "W7167311046",
+            "10.1371/journal.pone.0063614",
+            "10.1016/j.intell.2012.07.004",
+            "10.3758/s13415-026-01408-2",
+            "10.1037/a0029082",
+            "10.21203/rs.3.rs-9156758/v1",
+            "10.1038/s41746-026-02478-9",
+            "10.1525/collabra.203",
+            "10.17605/osf.io/kp3xf",
+            "10.3389/fnagi.2017.00039",
+            "10.1016/j.jml.2018.10.003"
+          ]
+        },
+        {
+          "name": "Fluid Intelligence",
+          "value": 13,
+          "paper_ids": [
+            "10.1037/a0027473",
+            "10.1037/a0020683",
+            "10.1177/0956797613492984",
+            "10.1016/j.intell.2026.102059",
+            "10.1371/journal.pone.0063614",
+            "10.1016/j.intell.2012.07.004",
+            "10.1037/a0029082",
+            "10.1037/a0032982",
+            "10.1037/dev0000265",
+            "10.3758/s13423-016-1217-0",
+            "10.1016/j.intell.2019.101386",
+            "10.1371/journal.pone.0024372",
+            "10.1016/j.jml.2018.10.003"
+          ]
+        },
+        {
+          "name": "Aging And Gerontology Research",
+          "value": 11,
+          "paper_ids": [
+            "W7250489495",
+            "10.1177/0956797614548725",
+            "10.1037/a0020683",
+            "W7167311046",
+            "10.1002/gps.3859",
+            "10.3390/jintelligence14070124",
+            "10.1037/a0032982",
+            "10.3758/s13421-012-0280-7",
+            "10.1016/j.intell.2019.101386",
+            "10.6092/unibo/amsacta/8864",
+            "10.3389/fnagi.2017.00039"
+          ]
+        }
+      ],
+      "total_papers": 40
+    }
+  },
+  "paper_list": [
+    {
+      "paper_id": "10.1177/0956797614548725",
+      "title": "Making Working Memory Work: A Meta-Analysis of Executive-Control and Working Memory Training in Older Adults",
+      "authors_short": "Julia Karbach, Paul Verhaeghen",
+      "authors_full": [
+        "Julia Karbach",
+        "Paul Verhaeghen"
+      ],
+      "year": 2014,
+      "venue": "Psychological Science",
+      "doi": "10.1177/0956797614548725",
+      "doi_url": "https://doi.org/10.1177/0956797614548725",
+      "abstract": "This meta-analysis examined the effects of process-based executive-function and working memory training (49 articles, 61 independent samples) in older adults (> 60 years). The interventions resulted in significant effects on performance on the trained task and near-transfer tasks; significant results were obtained for the net pretest-to-posttest gain relative to active and passive control groups and for the net effect at posttest relative to active and passive control groups. Far-transfer effects were smaller than near-transfer effects but were significant for the net pretest-to-posttest gain relative to passive control groups and for the net gain at posttest relative to both active and passive control groups. We detected marginally significant differences in training-induced improvements between working memory and executive-function training, but no differences between the training-induced improvements observed in older adults and younger adults, between the benefits associated with adaptive and nonadaptive training, or between the effects in active and passive control conditions. Gains did not vary with total training time.",
+      "tldr": null,
+      "rcs": 9,
+      "rcs_reasoning": "Karbach & Verhaeghen meta-analysis (61 samples) of WM/executive training in adults over 60, reporting near and far transfer; among the most-cited, defining syntheses on exactly this query.",
+      "rcs_flag": null,
+      "citation_count": 707,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed",
+        "crossref"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1037/a0020683",
+      "title": "Working memory training in older adults: Evidence of transfer and maintenance effects.",
+      "authors_short": "Erika Borella, Barbara Carretti, Francesco Riboldi, & Rossana De Béni",
+      "authors_full": [
+        "Erika Borella",
+        "Barbara Carretti",
+        "Francesco Riboldi",
+        "Rossana De Béni"
+      ],
+      "year": 2010,
+      "venue": "Psychology and Aging",
+      "doi": "10.1037/a0020683",
+      "doi_url": "https://doi.org/10.1037/a0020683",
+      "abstract": "Few studies have examined working memory (WM) training-related gains and their transfer and maintenance effects in older adults. This present research investigates the efficacy of a verbal WM training program in adults aged 65-75 years, considering specific training gains on a verbal WM (criterion) task as well as transfer effects on measures of visuospatial WM, short-term memory, inhibition, processing speed, and fluid intelligence. Maintenance of training benefits was evaluated at 8-month follow-up. Trained older adults showed higher performance than did controls on the criterion task and maintained this benefit after 8 months. Substantial general transfer effects were found for the trained group, but not for the control one. Transfer maintenance gains were found at follow-up, but only for fluid intelligence and processing speed tasks. The results are discussed in terms of cognitive plasticity in older adults.",
+      "tldr": null,
+      "rcs": 8,
+      "rcs_reasoning": "Borella et al. 2010 verbal WM training RCT in adults 65-75 with transfer and 8-month maintenance; foundational, widely cited empirical study on WM training in older adults.",
+      "rcs_flag": null,
+      "citation_count": 401,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": false
+    },
+    {
+      "paper_id": "10.1037/a0032982",
+      "title": "Working memory training and transfer in older adults: Effects of age, baseline performance, and training gains.",
+      "authors_short": "Katharina Zinke et al.",
+      "authors_full": [
+        "Katharina Zinke",
+        "Melanie Zeintl",
+        "Nathan S. Rose",
+        "Julia Putzmann",
+        "Andrea Pydde",
+        "Matthias Kliegel"
+      ],
+      "year": 2014,
+      "venue": "Developmental Psychology",
+      "doi": "10.1037/a0032982",
+      "doi_url": "https://doi.org/10.1037/a0032982",
+      "abstract": "Recent studies suggest that working memory training may benefit older adults; however, findings regarding training and transfer effects are mixed. The current study aimed to investigate the effects of a process-based training intervention in a diverse sample of older adults and explored possible moderators of training and transfer effects. For that purpose, 80 older adults (65-95 years) were assigned either to a training group that worked on visuospatial, verbal, and executive working memory tasks for 9 sessions over 3 weeks or to a control group. Performance on trained and transfer tasks was assessed in all participants before and after the training period, as well as at a 9-month follow-up. Analyses revealed significant training effects in all 3 training tasks in trained participants relative to controls, as well as near transfer to a verbal working memory task and far transfer to a fluid intelligence task. Encouragingly, all training effects and the transfer effect to verbal working memory were stable at the 9-month follow-up session. Further analyses revealed that training gains were predicted by baseline performance in training tasks and (to a lesser degree) by age. Gains in transfer tasks were predicted by age and by the amount of improvement in the trained tasks. These findings suggest that cognitive plasticity is preserved over a large range of old age and that even a rather short training regime can lead to (partly specific) training and transfer effects. However, baseline performance, age, and training gains moderate the amount of plasticity.",
+      "tldr": null,
+      "rcs": 7,
+      "rcs_reasoning": "Direct hit: WM training RCT in 80 older adults (65-95) with near/far transfer, 9-month follow-up and moderator analysis; well cited (297).",
+      "rcs_flag": null,
+      "citation_count": 297,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed",
+        "crossref"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.3758/s13421-012-0280-7",
+      "title": "Effects of working memory training in young and old adults",
+      "authors_short": "Claudia C. von Bastian, Nicolas Langer, Lutz Jäncke, & Klaus Oberauer",
+      "authors_full": [
+        "Claudia C. von Bastian",
+        "Nicolas Langer",
+        "Lutz Jäncke",
+        "Klaus Oberauer"
+      ],
+      "year": 2012,
+      "venue": "Memory & Cognition",
+      "doi": "10.3758/s13421-012-0280-7",
+      "doi_url": "https://doi.org/10.3758/s13421-012-0280-7",
+      "abstract": "Many cognitive abilities, including working memory and reasoning ability, decline with progressing age. In this study, we investigated whether four weeks of intensive working memory training would enhance working memory and reasoning performance in an age-comparative setting. Groups of 34 young (19-36 years) and 27 older (62-77 years) adults practiced tasks representing the three functional categories in the facet model of working memory capacity: storage and processing, relational integration, and supervision. The data were compared to those of a young and an old active control group who practiced tasks with low working memory demands. A cognitive test battery measuring near and far transfer was administered before and after training. Both age groups showed increased working memory performance in the trained tasks and in one structurally similar, but nontrained, task. Young adults also improved in a task measuring word-position binding in working memory. However, we found no far transfer to reasoning in either age group. The results provide evidence that working memory performance can be improved throughout the life span. However, in contrast to a previous study in which each facet of working memory capacity was trained separately, the present study showed that training multiple functional categories simultaneously induces less transfer.",
+      "tldr": null,
+      "rcs": 7,
+      "rcs_reasoning": "Age-comparative WM training study with active controls including older adults (62-77), testing near and far transfer; directly on query and well cited (132).",
+      "rcs_flag": null,
+      "citation_count": 132,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1016/j.intell.2019.101386",
+      "title": "Working memory training does not enhance older adults' cognitive skills: A comprehensive meta-analysis",
+      "authors_short": "Giovanni Sala et al.",
+      "authors_full": [
+        "Giovanni Sala",
+        "N. Deniz Aksaylı",
+        "K. Semir Tatlidil",
+        "Yasuyuki Gondo",
+        "Fernand R. Gobet"
+      ],
+      "year": 2019,
+      "venue": "Intelligence",
+      "doi": "10.1016/j.intell.2019.101386",
+      "doi_url": "https://doi.org/10.1016/j.intell.2019.101386",
+      "abstract": "In the last two decades, considerable efforts have been devoted to finding a way to enhance cognitive function by cognitive training. To date, the attempt to boost broad cognitive functions in the general population has failed. However, it is still possible that some cognitive training regimens exert a positive influence on specific populations, such as older adults. In this meta-analytic review, we investigated the effects of working memory (WM) training on older adults' cognitive skills. Three robust-variance-estimation meta-analyses (N = 2140, m = 43, and k = 698) were run to analyze the effects of the intervention on (a) the trained tasks, (b) near-transfer measures, and (c) far-transfer measures. While large effects were found for the trained tasks (g¯ = 0.877), only modest (g¯ = 0.274) and near-zero (g¯ = 0.121) effects were obtained in the near-transfer and far-transfer meta-analyses, respectively. Publication-bias analysis provided adjusted estimates that were slightly lower. Moreover, when active control groups were implemented, the far-transfer effects were null (g¯ = −0.008). Finally, the effects were highly consistent across studies (i.e., low or null true heterogeneity), especially in the near- and far-transfer models. While confirming the difficulty in obtaining transfer effects with cognitive training, these results corroborate recent empirical evidence suggesting that WM is not isomorphic with other fundamental cognitive skills such as fluid intelligence.",
+      "tldr": null,
+      "rcs": 7,
+      "rcs_reasoning": "Comprehensive meta-analysis (m=43, N=2140) of WM training effects specifically in older adults, finding no far transfer; a direct, key reference for the query.",
+      "rcs_flag": null,
+      "citation_count": 75,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1016/j.brs.2016.04.001",
+      "title": "Older Adults Improve on Everyday Tasks after Working Memory Training and Neurostimulation",
+      "authors_short": "Jaclyn A. Stephens, Marian E. Berryhill",
+      "authors_full": [
+        "Jaclyn A. Stephens",
+        "Marian E. Berryhill"
+      ],
+      "year": 2016,
+      "venue": "Brain stimulation",
+      "doi": "10.1016/j.brs.2016.04.001",
+      "doi_url": "https://doi.org/10.1016/j.brs.2016.04.001",
+      "abstract": "Aging is associated with decline in executive function (EF), upper-level cognitive abilities such as planning, problem solving, and working memory (WM). This decline is associated with age-related volume loss and reduced functional connectivity in the frontal lobes. Cognitive training interventions aim to counter these losses, but often fail to elicit benefits beyond improvements on trained tasks. Recent interventions pairing WM training with transcranial direct current stimulation (tDCS) have improved WM and elicited transfer to untrained EF tasks. Limitations in previous work include exclusive use of laboratory-based computer training and testing and poor characterization of the mechanism(s) of durable tDCS-linked change. To determine if tDCS-linked WM training improves performance on ecologically valid transfer measures administered in participants' homes. To explore intervention-based changes using neuroimaging (fNIRS) and genotyping (COMT val158met). 90 healthy older adult participants completed 5 sessions of WM training paired with tDCS (Sham, 1 mA tDCS, 2 mA tDCS; 15 min). At follow-up, we assessed performance change on laboratory-based and ecologically valid tasks. All participants showed improvement on trained tasks. Importantly, 2 mA of tDCS induced significantly greater far transfer gains after 1 month without contact. Gains were observed on standard far transfer tasks along with ecologically valid far transfer tasks, and stimulation was well tolerated by all participants. FNIRS and genotyping results were less conclusive, but provide promising avenues for future research initiatives. These findings highlight the translational value for tDCS-based interventions in healthy older adults interested in maintaining cognitive function.",
+      "tldr": null,
+      "rcs": 6,
+      "rcs_reasoning": "Older adults received WM training combined with tDCS, showing transfer to everyday tasks; directly relevant population and intervention, though the neurostimulation adjunct narrows it.",
+      "rcs_flag": null,
+      "citation_count": 146,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed",
+        "crossref"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1177/0956797617698139",
+      "title": "Direct-Current Stimulation Does Little to Improve the Outcome of Working Memory Training in Older Adults",
+      "authors_short": "Jonna Nilsson, Alexander V. Lebedev, Anders Rydström, & Martin Lövdén",
+      "authors_full": [
+        "Jonna Nilsson",
+        "Alexander V. Lebedev",
+        "Anders Rydström",
+        "Martin Lövdén"
+      ],
+      "year": 2017,
+      "venue": "Psychological Science",
+      "doi": "10.1177/0956797617698139",
+      "doi_url": "https://doi.org/10.1177/0956797617698139",
+      "abstract": "The promise of transcranial direct-current stimulation (tDCS) as a modulator of cognition has appealed to researchers, media, and the general public. Researchers have suggested that tDCS may increase effects of cognitive training. In this study of 123 older adults, we examined the interactive effects of 20 sessions of anodal tDCS over the left prefrontal cortex (vs. sham tDCS) and simultaneous working memory training (vs. control training) on change in cognitive abilities. Stimulation did not modulate gains from pre- to posttest on latent factors of either trained or untrained tasks in a statistically significant manner. A supporting meta-analysis ( n = 266), including younger as well as older individuals, showed that, when combined with training, tDCS was not much more effective than sham tDCS at changing working memory performance ( g = 0.07, 95% confidence interval, or CI = [-0.21, 0.34]) and global cognition performance ( g = -0.01, 95% CI = [-0.29, 0.26]) assessed in the absence of stimulation. These results question the general usefulness of current tDCS protocols for enhancing the effects of cognitive training on cognitive ability.",
+      "tldr": null,
+      "rcs": 6,
+      "rcs_reasoning": "Large RCT (n=123 older adults) of 20 sessions of WM training crossed with tDCS, plus a meta-analysis, in Psychological Science. Highly relevant, though the focus is tDCS augmentation rather than training efficacy itself.",
+      "rcs_flag": null,
+      "citation_count": 130,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed",
+        "crossref"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1002/gps.3859",
+      "title": "Gains in language comprehension relating to working memory training in healthy older adults",
+      "authors_short": "Barbara Carretti, Erika Borella, Michela Zavagnin, & Rossana De Béni",
+      "authors_full": [
+        "Barbara Carretti",
+        "Erika Borella",
+        "Michela Zavagnin",
+        "Rossana De Béni"
+      ],
+      "year": 2012,
+      "venue": "International Journal of Geriatric Psychiatry",
+      "doi": "10.1002/gps.3859",
+      "doi_url": "https://doi.org/10.1002/gps.3859",
+      "abstract": "OBJECTIVE: A growing number of studies are focusing on cognitive training procedures to delay age-related decline. Given the crucial role of working memory (WM) in everyday life, some studies have recently analyzed gains deriving from WM training and their transfer and maintenance effects in older adults. METHOD: The present study investigates the efficacy of a verbal WM training program in 20 65-75 year old adults with no cognitive impairments, considering the specific training-related gains in a verbal WM task (criterion) and the transfer effects on measures of WM updating, reasoning, and on abilities related more to daily life, that is language comprehension. Maintenance of training benefits was also assessed after 6 months. RESULTS: The older adults given training performed better than controls in the criterion task and retained this benefit 6 months later. Immediate transfer effects were seen in most of the abilities considered (reasoning and language comprehension performance) and were substantially maintained at the 6-month follow-up. CONCLUSION: Our results suggest that WM training is a promising approach for preserving abilities relating to everyday activities, helping to prolong older adults' independence and well-being.",
+      "tldr": null,
+      "rcs": 6,
+      "rcs_reasoning": "Verbal WM training RCT in healthy 65-75-year-olds with transfer to reasoning and language comprehension and 6-month maintenance. A direct hit from the Borella/De Beni line, but n=20 limits it to 6.",
+      "rcs_flag": null,
+      "citation_count": 120,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed",
+        "crossref"
+      ],
+      "is_oa": false
+    },
+    {
+      "paper_id": "10.3389/fnagi.2017.00039",
+      "title": "Comparison of Cognitive Change after Working Memory Training and Logic and Planning Training in Healthy Older Adults",
+      "authors_short": "Vina M. Goghari, Linette Lawlor‐Savage",
+      "authors_full": [
+        "Vina M. Goghari",
+        "Linette Lawlor‐Savage"
+      ],
+      "year": 2017,
+      "venue": "Frontiers in Aging Neuroscience",
+      "doi": "10.3389/fnagi.2017.00039",
+      "doi_url": "https://doi.org/10.3389/fnagi.2017.00039",
+      "abstract": "Recent attention has focused on the benefits of cognitive training in healthy adults. Many commercial cognitive training programs are available given the attraction of not only bettering one's cognitive capacity, but also potentially preventing age-related declines, which is of particular interest to older adults. The issue of whether cognitive training can improve performance within cognitive domains not trained (i.e., far transfer) is controversial, with meta-analyses of cognitive training both supporting and falsifying this claim. More support is present for the near transfer (i.e., transfer in cognitive domain trained) of cognitive training; however, not in all studies. To date, no studies have compared working memory training to training higher-level processes themselves, namely logic and planning. We studied 97 healthy older adults above the age of 65. Healthy older adults completed either an 8-week web-based cognitive training program on working memory or logic and planning. An additional no-training control group completed two assessments 8-weeks apart. Participants were assessed on cognitive measures of near and far transfer, including working memory, planning, reasoning, processing speed, verbal fluency, cognitive flexibility, and creativity. Participants improved on the trained tasks from the first day to last day of training. Bayesian analyses demonstrated no near or far transfer effects after cognitive training. These results support the conclusion that performance-adaptive computerized cognitive training may not enhance cognition in healthy older adults. Our lack of findings could be due to a variety of reasons, including studying a cohort of healthy older adults that were performing near their cognitive ceiling, employing a training protocol that was not sufficient to produce a change, or that no true findings exist. Research suggests numerous study factors that can moderate the results. In addition, the role of psychological variables, such as expectations and motivation to train, are critical in understanding the effects of cognitive training.",
+      "tldr": null,
+      "rcs": 6,
+      "rcs_reasoning": "Empirical comparison of WM training vs logic/planning training in healthy older adults assessing near and far transfer; directly relevant primary study, modest citations.",
+      "rcs_flag": null,
+      "citation_count": 45,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed",
+        "crossref"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1002/hbm.25337",
+      "title": "Age differences in functional network reconfiguration with working memory training",
+      "authors_short": "Alexandru D. Iordan et al.",
+      "authors_full": [
+        "Alexandru D. Iordan",
+        "Kyle Moored",
+        "Benjamin Katz",
+        "Katherine A. Cooke",
+        "Martin Buschkuehl",
+        "Susanne M. Jaeggi",
+        "Thad A. Polk",
+        "Scott Peltier",
+        "John Jonides",
+        "Patricia A. Reuter‐Lorenz"
+      ],
+      "year": 2021,
+      "venue": "Human Brain Mapping",
+      "doi": "10.1002/hbm.25337",
+      "doi_url": "https://doi.org/10.1002/hbm.25337",
+      "abstract": "Demanding cognitive functions like working memory (WM) depend on functional brain networks being able to communicate efficiently while also maintaining some degree of modularity. Evidence suggests that aging can disrupt this balance between integration and modularity. In this study, we examined how cognitive training affects the integration and modularity of functional networks in older and younger adults. Twenty three younger and 23 older adults participated in 10 days of verbal WM training, leading to performance gains in both age groups. Older adults exhibited lower modularity overall and a greater decrement when switching from rest to task, compared to younger adults. Interestingly, younger but not older adults showed increased task-related modularity with training. Furthermore, whereas training increased efficiency within, and decreased participation of, the default-mode network for younger adults, it enhanced efficiency within a task-specific salience/sensorimotor network for older adults. Finally, training increased segregation of the default-mode from frontoparietal/salience and visual networks in younger adults, while it diffusely increased between-network connectivity in older adults. Thus, while younger adults increase network segregation with training, suggesting more automated processing, older adults persist in, and potentially amplify, a more integrated and costly global workspace, suggesting different age-related trajectories in functional network reorganization with WM training.",
+      "tldr": null,
+      "rcs": 6,
+      "rcs_reasoning": "Directly studies verbal WM training in older vs younger adults with fMRI network measures; relevant mechanistic evidence, modest sample and citations.",
+      "rcs_flag": null,
+      "citation_count": 28,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1016/j.bbr.2026.116351",
+      "title": "Working memory training in older adults: Load- and phase-dependent changes in brain activation",
+      "authors_short": "Samantha Maltezos et al.",
+      "authors_full": [
+        "Samantha Maltezos",
+        "Samira Mellah",
+        "Lynn Valeyry Verty",
+        "Arnaud Boujut",
+        "Maxime Lussier",
+        "Louis Bherer",
+        "Sylvie Belleville"
+      ],
+      "year": 2026,
+      "venue": "Behavioural Brain Research",
+      "doi": "10.1016/j.bbr.2026.116351",
+      "doi_url": "https://doi.org/10.1016/j.bbr.2026.116351",
+      "abstract": "It has been demonstrated that cognitive training can improve working memory task performance in older adults; however, less is known about the associated brain changes. This study examines how brain activation changes in older adults as a function of working memory training improvement and how this relationship is influenced by task load and training phase. Participants were 58 cognitively healthy older and 28 younger adults from the Attentional Control Training for Older People (ACTOP) study. Older participants completed either working memory training or an active control condition (inhibition training) and received fMRI scans while completing an N-back task at low (1-back) and high (2-back) load before training (PRE), after 6 (MID) and 12 (POST) training sessions. Younger participants served as an age comparison for brain activation. Working memory training improvement was associated with an early (PRE to MID) decrease in activity in frontoparietal regions during the 1-back condition, followed by a late-phase (MID to POST) increase in activity in the frontal lobe during the 2-back condition. There were no significant associations in the control group. Furthermore, there was a significant difference in load-related activation (2>1 back) between older and younger adults at PRE, which was no longer observed at POST within the medial and left hemisphere, suggesting that training restores older adults' load-related modulation of activation to more youthlike levels. These results suggest that working memory training gain in older adults is associated with more efficient brain activation for low-load tasks and a greater ability to recruit neural resources as tasks become more demanding.",
+      "tldr": null,
+      "rcs": 6,
+      "rcs_reasoning": "Recent ACTOP study of WM training in healthy older adults with active control, examining load- and phase-dependent fMRI activation changes; direct hit with neural focus, not yet cited.",
+      "rcs_flag": "recent_unindexed",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed",
+        "crossref"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.3390/jintelligence14070124",
+      "title": "Cognitive and Psychological Transfer Effects of Length-Dependent Working Memory Training in Healthy Older Adults",
+      "authors_short": "Caterina Padulo et al.",
+      "authors_full": [
+        "Caterina Padulo",
+        "Anna Cascone",
+        "Francesco De Crescenzo",
+        "Onofrio Gigliotta",
+        "Beth Fairfield"
+      ],
+      "year": 2026,
+      "venue": "Journal of Intelligence",
+      "doi": "10.3390/jintelligence14070124",
+      "doi_url": "https://doi.org/10.3390/jintelligence14070124",
+      "abstract": "The verbal working memory training proposed by Borella and co-authors found specific and transfer effects among older adults. However, the effective training lengths needed to maximize transfer effects are not yet clear. Also, far-transfer effects related to psychological well-being and subjective health are still under debate. The present study aimed to assess gains and transfer effects of a modified version of the WM training protocol by Borella and co-authors by comparing the original three-session (1 h each) version to a modified eighteen-session (1 h each) version. Our results confirmed the already demonstrated specific cognitive effects that seem to increase as the number of sessions increases. Regarding psychological well-being and subjective health, we found that while even three sessions of training can diminish reported loneliness and negative affective states, the longer training significantly improves the subjective perception of general health, suggesting that longer working memory training may be particularly fruitful in promoting well-being and successful aging.",
+      "tldr": null,
+      "rcs": 6,
+      "rcs_reasoning": "Directly tests WM training dose (3 vs 18 sessions) in healthy older adults, with cognitive and well-being transfer outcomes. Recent with no citations yet; not penalized for that.",
+      "rcs_flag": "recent_unindexed",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed",
+        "crossref"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.21203/rs.3.rs-9156758/v1",
+      "title": "The Role of Inhibitory Control in Moderating Working Memory Training Transfer: Evidence from a Preregistered Trial with Older Adults",
+      "authors_short": "Anja Pahor, Morgan Gomez, Susanne M. Jaeggi, & Aaron R. Seitz",
+      "authors_full": [
+        "Anja Pahor",
+        "Morgan Gomez",
+        "Susanne M. Jaeggi",
+        "Aaron R. Seitz"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-9156758/v1",
+      "doi_url": "https://doi.org/10.21203/rs.3.rs-9156758/v1",
+      "abstract": "Most contemporary cognitive training programs incorporate gamified elements, yet the cognitive mechanisms through which gamification influences training and transfer remain poorly understood. Although gamification may enhance engagement, it can also introduce salient, task-irrelevant features that increase demands on executive control, particularly inhibitory control (IC). We therefore tested whether baseline IC moderates transfer following working memory training, hypothesizing that lower IC would constrain transfer by impairing the filtering of irrelevant information during training. We first examined this hypothesis in a secondary analysis of a published working memory training dataset in younger adults. We then tested its robustness in older adulthood in a preregistered, double-blind randomized crossover trial in which healthy older adults completed 40 sessions of N-back training in game and nongame conditions. The results of the latter showed that baseline IC significantly moderated transfer to Untrained N-back and Complex Span outcomes, whereas general cognitive ability did not. These findings identify IC as a key individual-difference factor in cognitive plasticity and suggest that baseline profiling may help tailor interventions for populations at risk of age-related cognitive decline.",
+      "tldr": null,
+      "rcs": 6,
+      "rcs_reasoning": "Preregistered double-blind randomized crossover trial of n-back WM training in healthy older adults examining inhibitory control as transfer moderator; directly on query, recent preprint.",
+      "rcs_flag": "recent_unindexed",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed",
+        "crossref"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1037/a0027473",
+      "title": "Is working memory training effective?",
+      "authors_short": "Zach Shipstead, Thomas S. Redick, & Randall W Engle",
+      "authors_full": [
+        "Zach Shipstead",
+        "Thomas S. Redick",
+        "Randall W Engle"
+      ],
+      "year": 2012,
+      "venue": "Psychological Bulletin",
+      "doi": "10.1037/a0027473",
+      "doi_url": "https://doi.org/10.1037/a0027473",
+      "abstract": "Working memory (WM) is a cognitive system that strongly relates to a person's ability to reason with novel information and direct attention to goal-relevant information. Due to the central role that WM plays in general cognition, it has become the focus of a rapidly growing training literature that seeks to affect broad cognitive change through prolonged training on WM tasks. Recent work has suggested that the effects of WM training extend to general fluid intelligence, attentional control, and reductions in symptoms of ADHD. We present a theoretically motivated perspective of WM and subsequently review the WM training literature in light of several concerns. These include (a) the tendency for researchers to define change to abilities using single tasks, (b) inconsistent use of valid WM tasks, (c) no-contact control groups, and (d) subjective measurement of change. The literature review highlights several findings that warrant further research but ultimately concludes that there is a need to directly demonstrate that WM capacity increases in response to training. Specifically, we argue that transfer of training to WM must be demonstrated using a wider variety of tasks, thus eliminating the possibility that results can be explained by task specific learning. Additionally, we express concern that many of the most promising results (e.g., increased intelligence) cannot be readily attributed to changes in WM capacity. Thus, a critical goal for future research is to uncover the mechanisms that lead to transfer of training.",
+      "tldr": null,
+      "rcs": 5,
+      "rcs_reasoning": "Highly cited Psychological Bulletin critical review of WM training efficacy and transfer methodology; central to the WM training debate but not focused on older adults.",
+      "rcs_flag": null,
+      "citation_count": 1314,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": false
+    },
+    {
+      "paper_id": "10.3758/s13423-016-1217-0",
+      "title": "Working memory training revisited: A multi-level meta-analysis of n-back training studies",
+      "authors_short": "Anna Soveri et al.",
+      "authors_full": [
+        "Anna Soveri",
+        "Jan Antfolk",
+        "Linda C. Karlsson",
+        "Benny Salo",
+        "Matti Laine"
+      ],
+      "year": 2017,
+      "venue": "Psychonomic Bulletin & Review",
+      "doi": "10.3758/s13423-016-1217-0",
+      "doi_url": "https://doi.org/10.3758/s13423-016-1217-0",
+      "abstract": "The efficacy of working memory (WM) training has been a controversial and hotly debated issue during the past years. Despite a large number of training studies and several meta-analyses, the matter has not yet been solved. We conducted a multi-level meta-analysis on the cognitive transfer effects in healthy adults who have been administered WM updating training with n-back tasks, the most common experimental WM training paradigm. Thanks to this methodological approach that has not been employed in previous meta-analyses in this field, we were able to include effect sizes from all relevant tasks used in the original studies. Altogether 203 effect sizes were derived from 33 published, randomized, controlled trials. In contrast to earlier meta-analyses, we separated task-specific transfer (here untrained n-back tasks) from other WM transfer tasks. Two additional cognitive domains of transfer that we analyzed consisted of fluid intelligence (Gf) and cognitive control tasks. A medium-sized transfer effect was observed to untrained n-back tasks. For other WM tasks, Gf, and cognitive control, the effect sizes were of similar size and very small. Moderator analyses showed no effects of age, training dose, training type (single vs. dual), or WM and Gf transfer task contents (verbal vs. visuospatial). We conclude that a substantial part of transfer following WM training with the n-back task is task-specific and discuss the implications of the results to WM training research.",
+      "tldr": null,
+      "rcs": 5,
+      "rcs_reasoning": "Well-cited multi-level meta-analysis of n-back WM training transfer in healthy adults; directly on WM training but not focused on older adults.",
+      "rcs_flag": null,
+      "citation_count": 422,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1016/j.jml.2018.10.003",
+      "title": "Working memory training involves learning new skills",
+      "authors_short": "Susan Elizabeth Gathercole, Darren Lee Dunning, Joni Holmes, & Dennis Graham Norris",
+      "authors_full": [
+        "Susan Elizabeth Gathercole",
+        "Darren Lee Dunning",
+        "Joni Holmes",
+        "Dennis Graham Norris"
+      ],
+      "year": 2018,
+      "venue": "Journal of Memory and Language",
+      "doi": "10.1016/j.jml.2018.10.003",
+      "doi_url": "https://doi.org/10.1016/j.jml.2018.10.003",
+      "abstract": "We present a new framework characterizing training-induced changes in WM as the acquisition of novel cognitive routines akin to learning a new skill. Predictions were tested in three studies analyzing the transfer between WM tasks following WM training. Study 1 reports a meta-analysis establishing substantial transfer when trained and untrained tasks shared either a serial recall, complex span or backward span paradigm. Transfer was weaker for serial recall of verbal than visuo-spatial material, suggesting that this paradigm is served by an existing verbal STM system and does not require a new routine. Re-analysis of published WM training data in Study 2 showed that transfer was restricted to tasks sharing properties proposed to require new routines. In a re-analysis of data from four studies, Study 3 demonstrated that transfer was greatest for children with higher fluid cognitive abilities. These findings suggest that development of new routines depends on general cognitive resources and that they can only be applied to other similarly-structured tasks.",
+      "tldr": null,
+      "rcs": 5,
+      "rcs_reasoning": "Influential theoretical framework and meta-analysis of WM training as skill learning explaining limited transfer; core to WM training mechanisms but not age-specific.",
+      "rcs_flag": null,
+      "citation_count": 285,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.3389/fnhum.2021.605213",
+      "title": "Working Memory Training Effects on White Matter Integrity in Young and Older Adults",
+      "authors_short": "Sabine Dziemian et al.",
+      "authors_full": [
+        "Sabine Dziemian",
+        "Sarah Appenzeller",
+        "Claudia C. von Bastian",
+        "Lutz Jäncke",
+        "Nicolas Langer"
+      ],
+      "year": 2021,
+      "venue": "Frontiers in Human Neuroscience",
+      "doi": "10.3389/fnhum.2021.605213",
+      "doi_url": "https://doi.org/10.3389/fnhum.2021.605213",
+      "abstract": "OBJECTIVES: Working memory is essential for daily life skills like reading comprehension, reasoning, and problem-solving. Healthy aging of the brain goes along with working memory decline that can affect older people's independence in everyday life. Interventions in the form of cognitive training are a promising tool for delaying age-related working memory decline, yet the underlying structural plasticity of white matter is hardly studied. METHODS: We conducted a longitudinal diffusion tensor imaging study to investigate the effects of an intensive four-week adaptive working memory training on white matter integrity quantified by global and tract-wise mean diffusivity. We compared diffusivity measures of fiber tracts that are associated with working memory of 32 young and 20 older participants that were randomly assigned to a working memory training group or an active control group. RESULTS: The behavioral analysis showed an increase in working memory performance after the four-week adaptive working memory training. The neuroanatomical analysis revealed a decrease in mean diffusivity in the working memory training group after the training intervention in the right inferior longitudinal fasciculus for the older adults. There was also a decrease in mean diffusivity in the working memory training group in the right superior longitudinal fasciculus for the older and young participants after the intervention. CONCLUSION: This study shows that older people can benefit from working memory training by improving their working memory performance that is also reflected in terms of improved white matter integrity in the superior longitudinal fasciculus and the inferior longitudinal fasciculus, where the first is an essential component of the frontoparietal network known to be essential in working memory.",
+      "tldr": null,
+      "rcs": 5,
+      "rcs_reasoning": "Adaptive WM training with an active control in young and older adults, showing white-matter (DTI) changes. Relevant but with a small older sample (n=20) and a mechanistic focus.",
+      "rcs_flag": null,
+      "citation_count": 33,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.3758/s13415-026-01408-2",
+      "title": "Boosting brainpower in ageing: Task-specific and transfer effects of tDCS-enhanced working memory training",
+      "authors_short": "Esteban León-Correa et al.",
+      "authors_full": [
+        "Esteban León-Correa",
+        "Philipp Ruhnau",
+        "Alex Bahrami Balani",
+        "Adam Qureshi",
+        "Dorothy Tse",
+        "Stergios Makris"
+      ],
+      "year": 2026,
+      "venue": "Cognitive Affective & Behavioral Neuroscience",
+      "doi": "10.3758/s13415-026-01408-2",
+      "doi_url": "https://doi.org/10.3758/s13415-026-01408-2",
+      "abstract": "Ageing is associated with neural alterations that impair cognitive abilities, particularly working memory (WM), which is the capacity to temporarily store and manipulate information essential for daily functioning. Transcranial direct current stimulation (tDCS) has shown promise in enhancing WM in older adults by modulating cortical excitability and promoting neuroplasticity. However, findings on the combined effects of tDCS and WM training remain inconsistent, especially regarding transfer of training gains to nontrained WM tasks (near-transfer effects). This study investigated the behavioural and neural effects of tDCS across distinct WM phases (encoding, retention/manipulation, and recall) in older adults. Participants were divided into two groups, receiving either active or sham tDCS targeting the left dorsolateral prefrontal cortex (DLPFC) during six sessions of adaptive WM training conducted over three weeks. Electroencephalographic (EEG) data were collected, focusing on theta and alpha oscillatory activity. Pre-, post-, and follow-up assessments included modified Letter Span and Corsi Tests, each featuring retention and manipulation conditions. Results revealed no additional behavioural or neural benefits of tDCS. Nonetheless, both groups exhibited task-specific performance improvements posttraining, observed exclusively in manipulation conditions, which were sustained at 1-month follow-up. These improvements were likely driven by the Operation Span (OSPAN) task, which engaged executive processes central to manipulation. Neural findings revealed distinct oscillatory changes and behaviour-neural associations, with correlations unique to the tDCS group that may indicate subtle modulatory effects. However, these results remain tentative given the limited sample size and inter-individual variability. Overall, the findings support adaptive WM training in older adults and underscore the importance of developing personalised tDCS protocols to optimise cognitive and neurophysiological outcomes.",
+      "tldr": null,
+      "rcs": 5,
+      "rcs_reasoning": "Adaptive WM training combined with tDCS/EEG in older adults; it supports training gains but the sample is small and the focus is tDCS add-on effects. Recent paper.",
+      "rcs_flag": "recent_unindexed",
+      "citation_count": 1,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "W7167311046",
+      "title": "Predicting Working Memory Training Gain in Younger and Older Adults: An Individual Differences Approach",
+      "authors_short": "Susanne M. Jaeggi, Rachel N. Smith-Peirce, & Q B Do",
+      "authors_full": [
+        "Susanne M. Jaeggi",
+        "Rachel N. Smith-Peirce",
+        "Q B Do"
+      ],
+      "year": 2026,
+      "venue": "OSF Preprints (OSF Preprints)",
+      "doi": null,
+      "doi_url": null,
+      "abstract": null,
+      "tldr": null,
+      "rcs": 5,
+      "rcs_reasoning": "Title directly targets predictors of WM training gains in older vs younger adults (Jaeggi group), but no abstract is available and it is an unindexed 2026 preprint; capped at 5.",
+      "rcs_flag": "no_abstract_uncertain",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": false
+    },
+    {
+      "paper_id": "10.3390/brainsci16080865",
+      "title": "Feasibility of Gamified EEG Neurofeedback Combined with Adaptive Working-Memory Training in Older Adults: A Pilot Study",
+      "authors_short": "Ping-Chen Tsai, Kea-Tiong Tang, Asangaedem Akpan, & Heba Lakany",
+      "authors_full": [
+        "Ping-Chen Tsai",
+        "Kea-Tiong Tang",
+        "Asangaedem Akpan",
+        "Heba Lakany"
+      ],
+      "year": 2026,
+      "venue": "Brain Sciences",
+      "doi": "10.3390/brainsci16080865",
+      "doi_url": "https://doi.org/10.3390/brainsci16080865",
+      "abstract": "BACKGROUND: Falls among older adults are linked to central nervous system deterioration and executive function deficits. OBJECTIVES: This study evaluates the feasibility of a gamified EEG-based neurofeedback intervention combined with adaptive working-memory training, targeting neural processes associated with attentional inhibition and working memory in older adults, and characterises, as exploratory secondary outcomes, the oscillatory and functional measures that change over the training period. METHODS: Twenty healthy older adults (65.0±3.3 years) completed a 24-session longitudinal training programme. The intervention combined real-time alpha-band neurofeedback (NF), targeting left-frontal alpha activity associated with inhibitory control, with an adaptive N-back task engaging theta-band working memory processes. Behavioural outcomes included the Colour Trail Making Test A and B (CTMT-A/B), the Berg Balance Scale short form (BBS-3P), and the four-item Dynamic Gait Index (DGI-4). EEG was recorded at the Early, Middle, and Later stages to characterise training-related neural and behavioural changes. RESULTS: The programme proved highly deliverable: adherence was 100% across all 24 sessions, no session was terminated early, and no severe adverse events occurred. Participants acquired control of the trained signal, with left-frontal alpha power rising across training at the neurofeedback target site, and frontal theta increased bilaterally under adaptive working memory load, consistent with the reduced hemispheric asymmetry characteristic of this age group. Scores changed in the direction of improvement on all four behavioural measures; however, functional changes were small, and cognitive changes cannot be separated from repeated-testing effects. Of sixteen candidate EEG-behaviour associations, four showed moderate-to-large participant-level coefficients and were retained as candidate associations: right-frontal alpha with balance (r=-0.64) and with gait adaptability (r=-0.48), and bilateral frontal theta with processing speed (r=-0.53 and -0.51). Several associations that appeared strong when observations were pooled across stages did not survive participant-level modelling, indicating that repeated-measures methods are needed in this literature. All associations are exploratory, uncorrected for multiplicity, and reported with effect sizes and confidence intervals. CONCLUSIONS: The gamified neurofeedback and working-memory training programme was feasible, well tolerated, and fully adhered to in a supervised experimental setting by community-dwelling older adults and was accompanied by measurable modulation of the targeted frontal rhythms. This study delivers a shortlist of candidate EEG features, with the effect-size estimates needed to power a confirmatory trial. Because the design is single-arm, both functional scales approached ceiling, and the same test forms were repeated at each stage, practice effects cannot be separated from intervention effects, and these associations are hypothesis-generating; a sham-controlled trial in a fall-prone population is the appropriate next step.",
+      "tldr": null,
+      "rcs": 5,
+      "rcs_reasoning": "WM (n-back) training combined with EEG neurofeedback in older adults, but small n=20 feasibility pilot with no control group.",
+      "rcs_flag": "recent_unindexed",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.17605/osf.io/kp3xf",
+      "title": "Working memory training and its transfer to space-time perception in typical aging adults: a mnemonic mediation approach",
+      "authors_short": "Floryne Riedl, Quentin Hallez",
+      "authors_full": [
+        "Floryne Riedl",
+        "Quentin Hallez"
+      ],
+      "year": 2026,
+      "venue": "Open Science Framework",
+      "doi": "10.17605/osf.io/kp3xf",
+      "doi_url": "https://doi.org/10.17605/osf.io/kp3xf",
+      "abstract": "Middle-aged adults (35 to 64 years) and older adults (65 to 99 years) are randomly assigned[QH1.1] to a working-memory training programme based on an adaptive complex span task, or to an active control condition matched on contact, duration and materials but without the storage load. Space–time interference and working-memory capacity are measured before and after the training period. The study tests whether training the central executive improves working-memory capacity (H1, near transfer) and whether that improvement reduces cross-dimensional interference between temporal and spatial estimation (H2, far transfer), which would establish memory as one of the routes by which the two magnitude dimensions interfere. Population group (middle-aged vs older adults) is a constituted between-subject factor; its interaction with the training effect is exploratory (H4).",
+      "tldr": null,
+      "rcs": 5,
+      "rcs_reasoning": "Preregistered RCT of adaptive complex-span WM training in middle-aged and older adults with active control; direct hit on topic but a protocol without results yet.",
+      "rcs_flag": "recent_unindexed",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1037/a0029082",
+      "title": "No evidence of intelligence improvement after working memory training: A randomized, placebo-controlled study.",
+      "authors_short": "Thomas S. Redick et al.",
+      "authors_full": [
+        "Thomas S. Redick",
+        "Zach Shipstead",
+        "Tyler L. Harrison",
+        "Kenny L. Hicks",
+        "David E. Fried",
+        "David Zachary Hambrick",
+        "Michael J. Kane",
+        "Randall W Engle"
+      ],
+      "year": 2013,
+      "venue": "Journal of Experimental Psychology General",
+      "doi": "10.1037/a0029082",
+      "doi_url": "https://doi.org/10.1037/a0029082",
+      "abstract": "Numerous recent studies seem to provide evidence for the general intellectual benefits of working memory training. In reviews of the training literature, Shipstead, Redick, and Engle (2010, 2012) argued that the field should treat recent results with a critical eye. Many published working memory training studies suffer from design limitations (no-contact control groups, single measures of cognitive constructs), mixed results (transfer of training gains to some tasks but not others, inconsistent transfer to the same tasks across studies), and lack of theoretical grounding (identifying the mechanisms responsible for observed transfer). The current study compared young adults who received 20 sessions of practice on an adaptive dual n-back program (working memory training group) or an adaptive visual search program (active placebo-control group) with a no-contact control group that received no practice. In addition, all subjects completed pretest, midtest, and posttest sessions comprising multiple measures of fluid intelligence, multitasking, working memory capacity, crystallized intelligence, and perceptual speed. Despite improvements on both the dual n-back and visual search tasks with practice, and despite a high level of statistical power, there was no positive transfer to any of the cognitive ability tests. We discuss these results in the context of previous working memory training research and address issues for future working memory training studies.",
+      "tldr": null,
+      "rcs": 4,
+      "rcs_reasoning": "Influential RCT on WM (dual n-back) training showing no far transfer to intelligence, but in young adults; useful critical/skeptical background, wrong population.",
+      "rcs_flag": null,
+      "citation_count": 765,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1525/collabra.203",
+      "title": "Near and Far Transfer in Cognitive Training: A Second-Order Meta-Analysis",
+      "authors_short": "Giovanni Sala et al.",
+      "authors_full": [
+        "Giovanni Sala",
+        "N. Deniz Aksaylı",
+        "K. Semir Tatlidil",
+        "Tomoko Tatsumi",
+        "Yasuyuki Gondo",
+        "Fernand R. Gobet"
+      ],
+      "year": 2019,
+      "venue": "Collabra Psychology",
+      "doi": "10.1525/collabra.203",
+      "doi_url": "https://doi.org/10.1525/collabra.203",
+      "abstract": "Theory building in science requires replication and integration of findings regarding a particular research question. Second-order meta-analysis (i.e., a meta-analysis of meta-analyses) offers a powerful tool for achieving this aim, and we use this technique to illuminate the controversial field of cognitive training. Recent replication attempts and large meta-analytic investigations have shown that the benefits of cognitive-training programs hardly go beyond the trained task and similar tasks. However, it is yet to be established whether the effects differ across cognitive-training programs and populations (children, adults, and older adults). We addressed this issue by using second-order meta-analysis. In Models 1 (k = 99) and 2 (k = 119), we investigated the impact of working-memory training on near-transfer (i.e., memory) and far-transfer (e.g., reasoning, speed, and language) measures, respectively, and whether it is mediated by the type of population. Model 3 (k = 233) extended Model 2 by adding six meta-analyses assessing the far-transfer effects of other cognitive-training programs (video-games, music, chess, and exergames). Model 1 showed that working-memory training does induce near transfer, and that the size of this effect is moderated by the type of population. By contrast, Models 2 and 3 highlighted that far-transfer effects are small or null. Crucially, when placebo effects and publication bias were controlled for, the overall effect size and true variance equaled zero. That is, no impact on far-transfer measures was observed regardless of the type of population and cognitive-training program. The lack of generalization of skills acquired by training is thus an invariant of human cognition.",
+      "tldr": null,
+      "rcs": 4,
+      "rcs_reasoning": "Second-order meta-analysis of near/far transfer across cognitive training programs including WM training; useful background on the transfer debate but not specific to older adults.",
+      "rcs_flag": null,
+      "citation_count": 360,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1038/s41746-026-02478-9",
+      "title": "Meta-analysis of computerised working memory training: behavioural gains, training parameters, transfer mechanisms, and neural correlates",
+      "authors_short": "Geng Li, Yang Liu, & Antao Chen Antao Chen",
+      "authors_full": [
+        "Geng Li",
+        "Yang Liu",
+        "Antao Chen Antao Chen"
+      ],
+      "year": 2026,
+      "venue": "npj Digital Medicine",
+      "doi": "10.1038/s41746-026-02478-9",
+      "doi_url": "https://doi.org/10.1038/s41746-026-02478-9",
+      "abstract": "Working memory training (WMT) is widely used to enhance cognitive task performance, yet traditional delivery poses challenges for sustained implementation; computerised working memory training (CWMT) provides a scalable digital format with standardised delivery and integrated monitoring and feedback. We conducted the first meta-analysis integrating behavioural and neuroimaging evidence to quantify the behavioural effects and neural correlates of CWMT, drawing on 45 neuroimaging studies. Multivariate meta-analysis indicated a moderate benefit of CWMT relative to controls (Hedges' g = 0.503, 95% CI [0.363-0.642]). Seed-based d mapping (SDM) identified training-related decreases in activation in the left angular gyrus (L-AG), bilateral superior frontal gyrus (SFG), right inferior parietal lobule (R-IPL), left cerebellum, and right middle frontal gyrus (R-MFG), a pattern compatible with reduced recruitment following training. Moderator analyses showed significant effects of task type, training compliance, total training dose, and age, but not cognitive status and sex. Moreover, CWMT-induced brain activation changes were associated with behavioural improvements, and significant co-activation was observed among the brain regions identified in the overall analysis. Together, these findings provide convergent evidence that CWMT is associated with improved cognitive task performance and reproducible modulation of task-related activation, supporting its relevance as a scalable digital approach to cognitive health.",
+      "tldr": null,
+      "rcs": 4,
+      "rcs_reasoning": "Meta-analysis of computerised WM training effects and neural correlates across populations; relevant background but not focused on older adults.",
+      "rcs_flag": "recent_unindexed",
+      "citation_count": 5,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "W7250489495",
+      "title": "Cognitive enhancement in aging: the benefits of a working memory training for typically-aging older adults.",
+      "authors_short": "CAMILLA LEROSE",
+      "authors_full": [
+        "CAMILLA LEROSE"
+      ],
+      "year": 2024,
+      "venue": "Padova Digital University Archive (Ateneo di Padova)",
+      "doi": null,
+      "doi_url": null,
+      "abstract": "reserved",
+      "tldr": null,
+      "rcs": 4,
+      "rcs_reasoning": "Title is a direct hit (WM training benefits in typically-aging older adults), but the abstract is 'reserved' and it is an uncited university-archive thesis; capped and reduced per missing-abstract rule.",
+      "rcs_flag": "abstract_unavailable",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": false
+    },
+    {
+      "paper_id": "10.12677/ap.2025.157419",
+      "title": "Research Progress on Working Memory Training for the Elderly",
+      "authors_short": "翠仪 颜",
+      "authors_full": [
+        "翠仪 颜"
+      ],
+      "year": 2025,
+      "venue": "Advances in Psychology",
+      "doi": "10.12677/ap.2025.157419",
+      "doi_url": "https://doi.org/10.12677/ap.2025.157419",
+      "abstract": null,
+      "tldr": null,
+      "rcs": 4,
+      "rcs_reasoning": "Title indicates a review of WM training for the elderly (direct topic match), but no abstract and a low-profile venue; scored by title only with missing-abstract cap.",
+      "rcs_flag": "no_abstract_uncertain",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": false
+    },
+    {
+      "paper_id": "10.25365/thesis.82522",
+      "title": "Development and evaluation of a cognitive training application for older adults",
+      "authors_short": "Yujin Choi",
+      "authors_full": [
+        "Yujin Choi"
+      ],
+      "year": 2026,
+      "venue": "University of Vienna",
+      "doi": "10.25365/thesis.82522",
+      "doi_url": "https://doi.org/10.25365/thesis.82522",
+      "abstract": "Einleitung: Der altersbedingte kognitive Abbau ist durch Rückgänge des Gedächtnisses, der Aufmerksamkeit und der exekutiven Funktionen gekennzeichnet. Er kann durch verschiedene Faktoren verursacht werden und erhöht das Risiko für neurodegenerative Erkrankungen erheblich. Sowohl der kognitive Abbau als auch das Auftreten neurodegenerativer Erkrankungen tragen zu einer zunehmenden sozialen und wirtschaftlichen Belastung bei. Kognitives Training, das strukturierte Übungen zur Förderung spezifischer kognitiver Funktionen wie Gedächtnis, Aufmerksamkeit und Verarbeitungsgeschwindigkeit umfasst, hat sich als vielversprechende Intervention erwiesen. Ein solches kognitives Training kann die kognitive Leistungsfähigkeit älterer Erwachsener verbessern und dazu beitragen, den kognitiven Abbau zu verzögern oder zu verhindern. Insbesondere mit den Fortschritten in der Technologie werden digitalisierte kognitive Trainingsprogramme immer beliebter und haben ihre Trainingseffekte gezeigt. Trotz der Verfügbarkeit wirksamer kognitiver Trainingsprogramme bleibt ihre Nutzung unter älteren Erwachsenen jedoch gering. Um dieses Problem anzugehen, haben wir ein interaktives kognitives Training entwickelt, das speziell darauf ausgelegt ist, die Motivation der Nutzerinnen und Nutzer zu steigern. Methoden: Es wurden gamifizierte kognitive Trainingsaufgaben entwickelt, die die Bereiche Gedächtnis, Aufmerksamkeit und Verarbeitungsgeschwindigkeit adressieren. Auf Grundlage dieser Designs wurde eine kognitive Trainingsanwendung mit drei gamifizierten kognitiven Trainingsaufgaben entwickelt und in einer computerbasierten Umgebung implementiert. Zur Erhebung der User Experience wurde eine Pilotstudie mit fünf jungen Erwachsenen in einem Labor durchgeführt. Die Teilnehmenden absolvierten eine Testsitzung mit der Prototyp-Anwendung, füllten anschließend den User Experience Questionnaire (UEQ) sowie das Revised Technology Acceptance Model (rTAM) aus und nahmen danach an einem halbstrukturierten Interview teil, um ihre subjektiven Erfahrungen weiter zu untersuchen. Die Hauptstudie umfasste zwölf gesunde Erwachsene im Alter von 50 bis 64 Jahren, die eine auf Grundlage des Feedbacks aus der Pilotstudie überarbeitete Version der Anwendung nutzten. Die verbesserte Anwendung enthielt einen erweiterten Umfang an Aufgabenitems, angepasste Schwierigkeitsgrade sowie neu hinzugefügte motivationale Funktionen. Die Teilnehmenden nutzten die Anwendung frei in ihrer eigenen Computerumgebung. Anschließend füllten sie den UEQ- und den rTAM-Fragebogen aus und nahmen an einem halbstrukturierten Interview teil. Die erhobenen Daten wurden mittels deskriptiver und thematischer Analyse ausgewertet. Ergebnisse: Die Teilnehmenden bewerteten die entwickelte Anwendung in den Ergebnissen des UEQ und des rTAM in beiden Studien positiv. In den halbstrukturierten Interviews zeigten die Teilnehmenden jedoch gemischte Antwortmuster. Auf Grundlage der thematischen Analyse der Antworten wurden fünf zentrale Themen identifiziert: wahrgenommene Benutzerfreundlichkeit, wahrgenommener Nutzen, Motivation, UX-Design und Verbesserungsvorschläge. Basierend auf diesen Ergebnissen wurden Empfehlungen für die Weiterentwicklung und zukünftige Evaluation der Anwendung abgeleitet. Diskussion: Die Motivation der Teilnehmenden wurde im Allgemeinen durch mehrere Faktoren beeinflusst, darunter Aufgabenschwierigkeit, Freude, Belohnungsstruktur und persönliche Gründe. Über alle Altersgruppen hinweg berichteten die Teilnehmenden, dass der wahrgenommene Nutzen der Anwendung, erwartete Vorteile sowie ein angemessenes Schwierigkeitsniveau, wichtige Motivationsfaktoren darstellen. Bei älteren Teilnehmenden spielten zudem Vertrautheit mit Technologie und Zugänglichkeit eine Rolle für ihre Motivation. Zukünftige Studien und Entwicklungen sollten daher diese Motivationsfaktoren berücksichtigen, um effektive kognitive Trainingsanwendungen zu gestalten, die sowohl ansprechend als auch für ältere Erwachsene zugänglich sind. Schlüsselwörter: kognitives Training; digitales kognitives Training; ältere Erwachsene; kognitive Gesundheit; Gamification; Motivation",
+      "tldr": null,
+      "rcs": 4,
+      "rcs_reasoning": "Thesis developing a cognitive training app for older adults; right population but general multi-domain cognitive training rather than WM-specific, unpublished thesis.",
+      "rcs_flag": "recent_unindexed",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.21203/rs.3.rs-9616028/v1",
+      "title": "Working Memory Training Across the Senses: A Systematic Review",
+      "authors_short": "William Fredborg, Nira Cedrés, & Jonas Olofsson",
+      "authors_full": [
+        "William Fredborg",
+        "Nira Cedrés",
+        "Jonas Olofsson"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-9616028/v1",
+      "doi_url": "https://doi.org/10.21203/rs.3.rs-9616028/v1",
+      "abstract": "Working memory (WM) training interventions are used to enhance cognitive abilities. Theories about WM emphasize its position as a higher-level cognitive domain with the potential to produce domain-general improvement following training. Although several reviews have focused on WM training effects and their transfer to untrained cognitive tasks, one important aspect remains insufficiently understood: cross-modal transfer, by which WM training in one sensory modality (e.g., vision) improves performance on analogous tasks in another modality (e.g., audition). Such generalization is commonly assumed, but rarely tested. We conducted a systematic review of WM training interventions with pre- and post-training WM assessment, classifying the sensory modalities engaged during training and testing. In total, 342 studies met the inclusion criteria. Almost all studies (99.1%) involved visual and/or auditory engagement. Only seven studies (2.0%) allowed evaluation of cross-modal transfer and were examined using narrative synthesis and descriptive comparison. Results revealed inconsistent and sometimes asymmetrical transfer patterns. These findings highlight cross-modal transfer as an understudied but important aspect of WM training research, potentially orthogonal to the commonly studied within-modality transfer across cognitive domains. The scarcity of appropriate designs and inconsistency of the available findings suggest that modality-general WM training effects cannot be assumed. This has implications for WM theory and claims of cognitive training benefits in multisensory environments outside the laboratory.",
+      "tldr": null,
+      "rcs": 4,
+      "rcs_reasoning": "Systematic review of WM training focused on cross-modal transfer across all populations; not specific to older adults.",
+      "rcs_flag": "recent_unindexed",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.21203/rs.3.rs-8354945/v1",
+      "title": "Group-Based Cognitive Training in Non-WEIRD Older Adults",
+      "authors_short": "Anat Mulla Haj et al.",
+      "authors_full": [
+        "Anat Mulla Haj",
+        "Yosra Khatib",
+        "Yuval Heled",
+        "Avi Mendelsohn",
+        "Nir Shalev"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-8354945/v1",
+      "doi_url": "https://doi.org/10.21203/rs.3.rs-8354945/v1",
+      "abstract": "Background Cognitive training (CT) interventions can improve brain health, yet research is heavily skewed toward Western, Educated, Industrialised, Rich, and Democratic (WEIRD) populations. Racial and ethnic minorities remain underrepresented in dementia prevention studies, despite facing unique structural and cultural barriers. This study evaluated a culturally adapted, group-based CT programme delivered in Arabic to older adults in Northern Israel. Methods A parallel-group controlled trial was conducted with 80 Arabic-speaking participants (aged ≥ 60) recruited from community day-care centres. Participants were assigned to one of four parallel groups (n = 20 each): Cognitive Training (CT) only, Physical Exercise (PE) only (active control), Combined CT and PE, or No-Intervention control. The intervention consisted of eight weekly group sessions. Pre- and post-intervention assessments included global cognition (MoCA), memory (CVLT-II, ROCFT), executive function (BRIEF-A), and physical performance. Results Participants in both the CT-only and Combined (CT + PE) groups demonstrated significant improvements in global cognition and memory performance compared to controls. The Physical Exercise group, despite serving as an active control for social engagement, showed no significant cognitive gains. Furthermore, combining physical exercise with cognitive training did not produce additive cognitive benefits over CT alone. Conclusions Community-based, culturally adapted CT delivered in participants' native language effectively improved global cognition and memory in a minority older adult population. These findings demonstrate the feasibility and importance of culturally grounded interventions in narrowing brain-health disparities beyond WEIRD populations.",
+      "tldr": null,
+      "rcs": 4,
+      "rcs_reasoning": "Controlled trial of culturally adapted group cognitive training in Arabic-speaking older adults; correct population but general cognitive training, not WM-specific; recent preprint.",
+      "rcs_flag": "recent_unindexed",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1177/0956797613492984",
+      "title": "Working Memory Training May Increase Working Memory Capacity but Not Fluid Intelligence",
+      "authors_short": "Tyler L. Harrison et al.",
+      "authors_full": [
+        "Tyler L. Harrison",
+        "Zach Shipstead",
+        "Kenny L. Hicks",
+        "David Zachary Hambrick",
+        "Thomas S. Redick",
+        "Randall W Engle"
+      ],
+      "year": 2013,
+      "venue": "Psychological Science",
+      "doi": "10.1177/0956797613492984",
+      "doi_url": "https://doi.org/10.1177/0956797613492984",
+      "abstract": "Working memory is a critical element of complex cognition, particularly under conditions of distraction and interference. Measures of working memory capacity correlate positively with many measures of real-world cognition, including fluid intelligence. There have been numerous attempts to use training procedures to increase working memory capacity and thereby performance on the real-world tasks that rely on working memory capacity. In the study reported here, we demonstrated that training on complex working memory span tasks leads to improvement on similar tasks with different materials but that such training does not generalize to measures of fluid intelligence.",
+      "tldr": null,
+      "rcs": 3,
+      "rcs_reasoning": "Influential study showing WM span training improves WM capacity but not fluid intelligence, but conducted in young adults (wrong population for the query).",
+      "rcs_flag": null,
+      "citation_count": 379,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": false
+    },
+    {
+      "paper_id": "10.1037/dev0000265",
+      "title": "Working memory training in typically developing children: A meta-analysis of the available evidence.",
+      "authors_short": "Giovanni Sala, Fernand R. Gobet",
+      "authors_full": [
+        "Giovanni Sala",
+        "Fernand R. Gobet"
+      ],
+      "year": 2017,
+      "venue": "Developmental Psychology",
+      "doi": "10.1037/dev0000265",
+      "doi_url": "https://doi.org/10.1037/dev0000265",
+      "abstract": "The putative effectiveness of working memory (WM) training at enhancing cognitive and academic skills is still ardently debated. Several researchers have claimed that WM training fosters not only skills such as visuospatial WM and short-term memory (STM), but also abilities outside the domain of WM, such as fluid intelligence and mathematics. Other researchers, while acknowledging the positive effect of WM training on WM-related cognitive skills, are much more pessimistic about the ability of WM training to improve other cognitive and academic skills. In other words, the idea that far-transfer-that is, the generalization of a set of skills across two domains only loosely related to each other-may take place in WM training is still controversial. In this meta-analysis, the authors focused on the effects of WM training on cognitive and academic skills (e.g., fluid intelligence, attention/inhibition, mathematics, and literacy) in typically developing (TD) children (aged 3 to 16). Whereas WM training exerted a significant effect on cognitive skills related to WM training (g = 0.46), little evidence was found regarding far-transfer effects (g = 0.12). Moreover, the size of the effects was inversely related to the quality of the design (i.e., random allocation to the groups and presence of an active control group). Results suggest that WM training is ineffective at enhancing TD children's cognitive or academic skills and that, when positive effects are observed, they are modest at best. Thus, in line with other types of training, far-transfer rarely occurs and its effects are minimal. (PsycINFO Database Record",
+      "tldr": null,
+      "rcs": 3,
+      "rcs_reasoning": "Meta-analysis of WM training in typically developing children; same intervention, wrong population.",
+      "rcs_flag": null,
+      "citation_count": 285,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1371/journal.pone.0063614",
+      "title": "Failure of Working Memory Training to Enhance Cognition or Intelligence",
+      "authors_short": "Todd W. Thompson et al.",
+      "authors_full": [
+        "Todd W. Thompson",
+        "Michael Waskom",
+        "Keri-Lee A. Garel",
+        "Carlos Cardenas‐Iniguez",
+        "Gretchen Reynolds",
+        "Rebecca E. Winter",
+        "Patricia Chang",
+        "Kiersten Pollard",
+        "Nupur Lala",
+        "George A. Alvarez",
+        "John D. E. Gabrieli"
+      ],
+      "year": 2013,
+      "venue": "PLoS ONE",
+      "doi": "10.1371/journal.pone.0063614",
+      "doi_url": "https://doi.org/10.1371/journal.pone.0063614",
+      "abstract": "Fluid intelligence is important for successful functioning in the modern world, but much evidence suggests that fluid intelligence is largely immutable after childhood. Recently, however, researchers have reported gains in fluid intelligence after multiple sessions of adaptive working memory training in adults. The current study attempted to replicate and expand those results by administering a broad assessment of cognitive abilities and personality traits to young adults who underwent 20 sessions of an adaptive dual n-back working memory training program and comparing their post-training performance on those tests to a matched set of young adults who underwent 20 sessions of an adaptive attentional tracking program. Pre- and post-training measurements of fluid intelligence, standardized intelligence tests, speed of processing, reading skills, and other tests of working memory were assessed. Both training groups exhibited substantial and specific improvements on the trained tasks that persisted for at least 6 months post-training, but no transfer of improvement was observed to any of the non-trained measurements when compared to a third untrained group serving as a passive control. These findings fail to support the idea that adaptive working memory training in healthy young adults enhances working memory capacity in non-trained tasks, fluid intelligence, or other measures of cognitive abilities.",
+      "tldr": null,
+      "rcs": 3,
+      "rcs_reasoning": "Well-cited null-transfer n-back training study, but in young adults only. Useful for context on the transfer debate but the population is wrong.",
+      "rcs_flag": null,
+      "citation_count": 265,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1371/journal.pone.0024372",
+      "title": "Extending Brain-Training to the Affective Domain: Increasing Cognitive and Affective Executive Control through Emotional Working Memory Training",
+      "authors_short": "Susanne Schweizer, Adam Hampshire, & Tim Dalgleish",
+      "authors_full": [
+        "Susanne Schweizer",
+        "Adam Hampshire",
+        "Tim Dalgleish"
+      ],
+      "year": 2011,
+      "venue": "PLoS ONE",
+      "doi": "10.1371/journal.pone.0024372",
+      "doi_url": "https://doi.org/10.1371/journal.pone.0024372",
+      "abstract": "So-called 'brain-training' programs are a huge commercial success. However, empirical evidence regarding their effectiveness and generalizability remains equivocal. This study investigated whether brain-training (working memory [WM] training) improves cognitive functions beyond the training task (transfer effects), especially regarding the control of emotional material since it constitutes much of the information we process daily. Forty-five participants received WM training using either emotional or neutral material, or an undemanding control task. WM training, regardless of training material, led to transfer gains on another WM task and in fluid intelligence. However, only brain-training with emotional material yielded transferable gains to improved control over affective information on an emotional Stroop task. The data support the reality of transferable benefits of demanding WM training and suggest that transferable gains across to affective contexts require training with material congruent to those contexts. These findings constitute preliminary evidence that intensive cognitively demanding brain-training can improve not only our abstract problem-solving capacity, but also ameliorate cognitive control processes (e.g. decision-making) in our daily emotive environments.",
+      "tldr": null,
+      "rcs": 3,
+      "rcs_reasoning": "Emotional vs neutral WM training study in young-adult sample; same intervention but different population and affective focus.",
+      "rcs_flag": null,
+      "citation_count": 245,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.3758/s13423-025-02773-8",
+      "title": "Broad and sustained transfer effects of executive n-back working memory training",
+      "authors_short": "Dan-Yi Cao et al.",
+      "authors_full": [
+        "Dan-Yi Cao",
+        "Teng-Nan Zhang",
+        "Yang Zhang",
+        "En Zhang",
+        "Gongliang Zhang"
+      ],
+      "year": 2026,
+      "venue": "Psychonomic Bulletin & Review",
+      "doi": "10.3758/s13423-025-02773-8",
+      "doi_url": "https://doi.org/10.3758/s13423-025-02773-8",
+      "abstract": "Working memory training (WMT) is one of the most widely studied areas in cognitive training. A central concern in WMT research is the transferability of training effects, which remains a topic of ongoing debate. Recently, an executive n-back paradigm, which increases the manipulation of working memory load, has been proposed as a more suitable approach to assess working memory. In the present study, we examined whether executive n-back training, compared to traditional n-back training, led to broader transfer effects across cognitive tasks. Over six daily sessions, participants completed either the executive n-back task or the traditional n-back task. The findings demonstrated that executive n-back training transferred to the Operation Span task, which also measures working memory but differs structurally from the n-back task, and to the task switching, which assesses cognitive flexibility. Furthermore, these transfer effects persisted even after a 3-month interval. These findings suggest that the executive n-back task is more effective than the traditional n-back task. Moreover, this research sheds light on the potential applications of executive n-back training in enhancing cognitive functions more generally, highlighting its utility in both clinical and educational settings where cognitive flexibility and working memory improvements are critical.",
+      "tldr": null,
+      "rcs": 3,
+      "rcs_reasoning": "Compares executive vs traditional n-back training for transfer; no older-adult population is mentioned, so it is the same intervention in a different sub-area.",
+      "rcs_flag": null,
+      "citation_count": 1,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "is_oa": false
+    },
+    {
+      "paper_id": "10.1016/b978-0-443-44982-6.00013-2",
+      "title": "Working memory training",
+      "authors_short": "Christos Constantinidis",
+      "authors_full": [
+        "Christos Constantinidis"
+      ],
+      "year": 2026,
+      "venue": "Elsevier eBooks",
+      "doi": "10.1016/b978-0-443-44982-6.00013-2",
+      "doi_url": "https://doi.org/10.1016/b978-0-443-44982-6.00013-2",
+      "abstract": null,
+      "tldr": null,
+      "rcs": 3,
+      "rcs_reasoning": "Generic book chapter titled 'Working memory training' with no abstract; no indication it addresses older adults.",
+      "rcs_flag": "no_abstract_uncertain",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": false
+    },
+    {
+      "paper_id": "W7152939414",
+      "title": "Transferable working memory training via diverse tasks and bridging",
+      "authors_short": "Gangyao Yang",
+      "authors_full": [
+        "Gangyao Yang"
+      ],
+      "year": 2026,
+      "venue": "OSF Preprints (OSF Preprints)",
+      "doi": null,
+      "doi_url": null,
+      "abstract": "The data used to generate all figures in the main text and extended data figures.",
+      "tldr": null,
+      "rcs": 3,
+      "rcs_reasoning": "OSF preprint on transferable WM training via diverse tasks; abstract only describes figure data and gives no indication of an older-adult sample.",
+      "rcs_flag": "abstract_unavailable",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": false
+    },
+    {
+      "paper_id": "10.6092/unibo/amsacta/8864",
+      "title": "Dataset about Cognitive Training of Planning Skills in Older Adults",
+      "authors_short": "Mauro Gáspari, Sara Zuppiroli",
+      "authors_full": [
+        "Mauro Gáspari",
+        "Sara Zuppiroli"
+      ],
+      "year": 2026,
+      "venue": null,
+      "doi": "10.6092/unibo/amsacta/8864",
+      "doi_url": "https://doi.org/10.6092/unibo/amsacta/8864",
+      "abstract": "This dataset presents the data of a cognitive training experiment to enhance planning abilities involving 22 older adults. The experiment is described in the following paper: Cognitive training with unforeseen events using a deterministic planner, by Mauro Gaspari, Sara Zuppiroli, Grazia Cerullo, Fabio Le Piane, Michele Persiani, Giovanna Mion, and Franca Stablum, submitted for publication which is available upon request.",
+      "tldr": null,
+      "rcs": 3,
+      "rcs_reasoning": "Dataset from planning-skills cognitive training in 22 older adults; right population but planning rather than WM training, and only a data record.",
+      "rcs_flag": "recent_unindexed",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.69849/p68tjv62",
+      "title": "A realidade virtual no treinamento físico e cognitivo de idosos: uma revisão sistemática.",
+      "authors_short": "Camila Brito de Souza, Rosana Pimenta Carvalho de Souza, & Solange Ferreira Tavares",
+      "authors_full": [
+        "Camila Brito de Souza",
+        "Rosana Pimenta Carvalho de Souza",
+        "Solange Ferreira Tavares"
+      ],
+      "year": 2026,
+      "venue": "Revista fisio&terapia",
+      "doi": "10.69849/p68tjv62",
+      "doi_url": "https://doi.org/10.69849/p68tjv62",
+      "abstract": "The increase in the elderly population has stimulated the search for innovative methods that guarantee the functionality and quality of life of older adults. In this scenario, virtual reality presents itself as a promising technology for physical and mental training. The objective of this study was to examine the scientific evidence on the use of virtual reality in older adults through a systematic review. The study was conducted using the PubMed, BVS, SciELO, and PEDro databases, taking into account articles published between 2019 and 2025, accessible in full in Portuguese and English. Clinical trials and experimental studies that directly addressed the topic were included. The results suggest that virtual reality plays an important role in improving balance, motor coordination, and cognitive functions, as well as increasing motivation and adherence to treatment. However, limitations were found, such as the absence of standardized protocols, the high cost of equipment, and the need for technological adjustments. Therefore, virtual reality demonstrates great potential as an auxiliary tool in the rehabilitation of older adults, but further studies are needed to confirm its effectiveness and expand its clinical use.",
+      "tldr": null,
+      "rcs": 3,
+      "rcs_reasoning": "Portuguese systematic review of virtual reality for physical and cognitive training in elderly; right population but VR/general training, not WM training.",
+      "rcs_flag": "recent_unindexed",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": true
+    },
+    {
+      "paper_id": "10.1016/j.intell.2012.07.004",
+      "title": "Working memory training does not improve intelligence in healthy young adults",
+      "authors_short": "Weng-Tink Chooi, Lee A. Thompson",
+      "authors_full": [
+        "Weng-Tink Chooi",
+        "Lee A. Thompson"
+      ],
+      "year": 2012,
+      "venue": "Intelligence",
+      "doi": "10.1016/j.intell.2012.07.004",
+      "doi_url": "https://doi.org/10.1016/j.intell.2012.07.004",
+      "abstract": null,
+      "tldr": null,
+      "rcs": 2,
+      "rcs_reasoning": "Well-known null-transfer WM training replication, but in healthy young adults; no abstract available, so dropped one point from 3.",
+      "rcs_flag": "no_abstract_uncertain",
+      "citation_count": 257,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": false
+    },
+    {
+      "paper_id": "10.1016/j.intell.2026.102059",
+      "title": "Differences in working memory training tasks for improving fluid intelligence in typically developing children: The mediation effect of inhibitory control",
+      "authors_short": "Yan Hong, Renlai Zhou",
+      "authors_full": [
+        "Yan Hong",
+        "Renlai Zhou"
+      ],
+      "year": 2026,
+      "venue": "Intelligence",
+      "doi": "10.1016/j.intell.2026.102059",
+      "doi_url": "https://doi.org/10.1016/j.intell.2026.102059",
+      "abstract": null,
+      "tldr": null,
+      "rcs": 2,
+      "rcs_reasoning": "WM training for fluid intelligence in typically developing children: same intervention, wrong population. No abstract, so dropped one point from 3.",
+      "rcs_flag": "no_abstract_uncertain",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "discovery_path": null,
+      "sources": [
+        "openalex"
+      ],
+      "is_oa": false
+    }
+  ],
+  "prisma_log": {
+    "1_database_information": {
+      "databases": [
+        "openalex",
+        "crossref",
+        "pubmed"
+      ],
+      "primary": "OpenAlex",
+      "note": "OpenAlex polite pool + Semantic Scholar (supplement). Audit may add PubMed/arXiv."
+    },
+    "2_multi_database_searching": {
+      "performed": true,
+      "rationale": "Multi-database search reduces single-source bias (Bramer 2018: 98.3% recall achievable with >=2 databases)."
+    },
+    "3_study_registries": {
+      "queried": false,
+      "note": "Not queried by default. Available via audit tier add-ons if user enables Cochrane/ClinicalTrials."
+    },
+    "4_online_resources_browsing": {
+      "performed": false,
+      "note": "Out of scope for this skill; pre-supplied via user citation seeds when relevant."
+    },
+    "5_citation_searching": {
+      "performed": false,
+      "method": "OpenAlex forward+backward citation chase up to configured max_hops.",
+      "max_hops": 0,
+      "seeds_count": 0
+    },
+    "6_contacts": {
+      "performed": false,
+      "note": "Skill does not contact authors; relies on published records only."
+    },
+    "7_other_methods": {
+      "performed": false,
+      "methods": []
+    },
+    "8_full_search_strategies": {
+      "queries": [
+        "(\"working memory training\" OR \"working memory intervention\" OR \"cognitive training\") AND (\"older adults\" OR elderly OR aging)",
+        "(\"working memory training\" OR \"working memory intervention\") AND (transfer OR \"fluid intelligence\" OR \"cognitive function\")"
+      ],
+      "boolean_expressions": [
+        {
+          "text": "(\"working memory training\" OR \"working memory intervention\" OR \"cognitive training\") AND (\"older adults\" OR elderly OR aging)",
+          "openalex": null,
+          "semantic_scholar": null,
+          "type": null
+        },
+        {
+          "text": "(\"working memory training\" OR \"working memory intervention\") AND (transfer OR \"fluid intelligence\" OR \"cognitive function\")",
+          "openalex": null,
+          "semantic_scholar": null,
+          "type": null
+        }
+      ],
+      "note": "Strategy reproducible; same boolean expressions executed against each database."
+    },
+    "9_limits_and_restrictions": {
+      "filters_applied": [
+        [],
+        []
+      ],
+      "language": null,
+      "publication_type": null,
+      "note": "No restrictive filters by default; tier budget bounds the number of records returned."
+    },
+    "10_search_filters": {
+      "validated_filters_used": [],
+      "note": "No pre-validated hedges used; query plan uses LLM-decomposed terms."
+    },
+    "11_prior_work": {
+      "force_includes": [],
+      "note": "User-supplied force_include DOIs (config force_include) are merged into the result set."
+    },
+    "12_updates": {
+      "incremental_search": false,
+      "note": "Not incremental within a single run; checkpoint enables manual re-run on demand."
+    },
+    "13_dates_of_searches": {
+      "search_started_at": null,
+      "search_ended_at": null,
+      "wall_clock_seconds": 32.0
+    },
+    "14_total_records": {
+      "records_screened": 40,
+      "papers_in_kg": 40,
+      "highly_relevant_count": 5,
+      "coverage_estimate": 0.816,
+      "coverage_method": "sample_coverage"
+    },
+    "15_deduplication": {
+      "performed": true,
+      "method": "FederatedKG dedup: DOI (Level 1) -> arXiv ID (Level 2) -> PMID/OpenAlex/SS fallback -> (normalized_title, year) (last resort). E5b guard prevents same-title-different-DOI collapse.",
+      "note": "Provenance preserved per paper in sources[]."
+    },
+    "16_record_management": {
+      "tool": "paper-search-pro/2.0",
+      "format": "JSONL append-only checkpoint + materialized JSON outputs",
+      "outputs_produced": []
+    },
+    "_meta": {
+      "search_id": "wm_training_older_adults_quick_20261213_062216",
+      "user_query": "Quick tier test: working memory training in older adults (sources: OpenAlex, PubMed, CrossRef only)",
+      "tier": "quick"
+    }
+  },
+  "summary": "This search returned 40 screened papers on working memory training in older adults, with 5 classified as highly relevant (RCS >= 7) and 13 at RCS >= 6. The literature agrees that healthy older adults improve on the trained working memory tasks and on closely related untrained tasks (near transfer), and that these gains can persist for six to nine months. Borella et al. (2010) showed this in a randomized trial of adults aged 65-75, with transfer to fluid reasoning and maintenance at eight months.\n\nMost primary studies are small randomized or quasi-randomized trials comparing adaptive working memory training (verbal span, n-back) with active or passive controls, followed by near- and far-transfer batteries; a newer strand adds fMRI or tDCS to probe mechanisms (Iordan et al., 2021; Nilsson et al., 2017).\n\nFive papers anchor the area. Karbach and Verhaeghen (2014, Psychological Science, 707 citations) pooled 61 samples of adults over 60 and reported both near and far transfer. Sala et al. (2019, Intelligence) re-analysed 43 studies (N = 2,140) and found no reliable far transfer once active controls and publication bias were taken into account. Zinke et al. (2014, Developmental Psychology) linked transfer to age, baseline ability and training gains. Von Bastian et al. (2012, Memory & Cognition) compared young and old trainees with active controls. Shipstead et al. (2012, Psychological Bulletin), a methodological critique not specific to ageing, set the design standards later trials follow.\n\nThe open question is far transfer: whether training improves reasoning, everyday function or cognitive decline, or only performance on tasks resembling the training. Dose (Padulo et al., 2026), individual moderators such as inhibitory control (Pahor et al., 2026 preprint) and the added value of neurostimulation remain unsettled.\n\n*Caveat: Quick tier. 40 of 88 retrieved papers were screened; Semantic Scholar enrichment and citation chasing were skipped; OpenAlex was queried without an API key.*\n"
+}

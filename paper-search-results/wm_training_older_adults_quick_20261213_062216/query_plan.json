@@ -1,0 +1,16 @@
+{
+  "strategies": [
+    {
+      "query": "(\"working memory training\" OR \"working memory intervention\" OR \"cognitive training\") AND (\"older adults\" OR elderly OR aging)",
+      "note": "PICO: P=older adults, I=WM/cognitive training"
+    },
+    {
+      "query": "(\"working memory training\" OR \"working memory intervention\") AND (transfer OR \"fluid intelligence\" OR \"cognitive function\")",
+      "note": "no population block (recall)"
+    }
+  ],
+  "year_min": null,
+  "year_max": null,
+  "framework": "PICO",
+  "tier": "quick"
+}

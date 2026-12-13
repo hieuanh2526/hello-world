@@ -1,0 +1,62 @@
+[
+ {
+  "paper_id": "doi|10.1037/a0029082",
+  "rcs": 4,
+  "reasoning": "Influential RCT on WM (dual n-back) training showing no far transfer to intelligence, but in young adults; useful critical/skeptical background, wrong population.",
+  "flag": null
+ },
+ {
+  "paper_id": "doi|10.25365/thesis.82522",
+  "rcs": 4,
+  "reasoning": "Thesis developing a cognitive training app for older adults; right population but general multi-domain cognitive training rather than WM-specific, unpublished thesis.",
+  "flag": "recent_unindexed"
+ },
+ {
+  "paper_id": "doi|10.1002/hbm.25337",
+  "rcs": 6,
+  "reasoning": "Directly studies verbal WM training in older vs younger adults with fMRI network measures; relevant mechanistic evidence, modest sample and citations.",
+  "flag": null
+ },
+ {
+  "paper_id": "doi|10.1037/a0032982",
+  "rcs": 7,
+  "reasoning": "Direct hit: WM training RCT in 80 older adults (65-95) with near/far transfer, 9-month follow-up and moderator analysis; well cited (297).",
+  "flag": null
+ },
+ {
+  "paper_id": "doi|10.3390/brainsci16080865",
+  "rcs": 5,
+  "reasoning": "WM (n-back) training combined with EEG neurofeedback in older adults, but small n=20 feasibility pilot with no control group.",
+  "flag": "recent_unindexed"
+ },
+ {
+  "paper_id": "doi|10.21203/rs.3.rs-9616028/v1",
+  "rcs": 4,
+  "reasoning": "Systematic review of WM training focused on cross-modal transfer across all populations; not specific to older adults.",
+  "flag": "recent_unindexed"
+ },
+ {
+  "paper_id": "doi|10.3758/s13421-012-0280-7",
+  "rcs": 7,
+  "reasoning": "Age-comparative WM training study with active controls including older adults (62-77), testing near and far transfer; directly on query and well cited (132).",
+  "flag": null
+ },
+ {
+  "paper_id": "doi|10.1037/dev0000265",
+  "rcs": 3,
+  "reasoning": "Meta-analysis of WM training in typically developing children; same intervention, wrong population.",
+  "flag": null
+ },
+ {
+  "paper_id": "doi|10.21203/rs.3.rs-9156758/v1",
+  "rcs": 6,
+  "reasoning": "Preregistered double-blind randomized crossover trial of n-back WM training in healthy older adults examining inhibitory control as transfer moderator; directly on query, recent preprint.",
+  "flag": "recent_unindexed"
+ },
+ {
+  "paper_id": "doi|10.1038/s41746-026-02478-9",
+  "rcs": 4,
+  "reasoning": "Meta-analysis of computerised WM training effects and neural correlates across populations; relevant background but not focused on older adults.",
+  "flag": "recent_unindexed"
+ }
+]

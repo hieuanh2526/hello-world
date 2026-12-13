@@ -1,0 +1,23 @@
+{
+  "search_id": "wm_training_older_adults_quick_20261213_062216",
+  "query": "Quick tier test: working memory training in older adults (sources: OpenAlex, PubMed, CrossRef only)",
+  "original_user_query": "Quick tier test: working memory training in older adults (sources: OpenAlex, PubMed, CrossRef only)",
+  "search_topic": "working memory training in older adults",
+  "display_title": "Working Memory Training in Older Adults: Near-Transfer Gains and Contested Far Transfer",
+  "language": "en",
+  "tier": "quick",
+  "wall_clock_total_s": 32.0,
+  "papers_evaluated": 40,
+  "papers_in_kg": 40,
+  "highly_relevant_count": 5,
+  "closely_related_count": 16,
+  "coverage_estimate": 0.816,
+  "coverage_ci": [
+    0.664,
+    0.969
+  ],
+  "coverage_method": "sample_coverage",
+  "generated_at": "2026-12-13T06:24:41.304674",
+  "skill_version": "paper-search-pro/2.5.0",
+  "stop_reason": null
+}

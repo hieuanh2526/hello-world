@@ -1,0 +1,7 @@
+{
+  "count": 1520,
+  "year_min": 2025,
+  "year_max": 2026,
+  "matched_in": "title_and_abstract",
+  "query": "(\"working memory training\" OR \"working memory intervention\" OR \"cognitive training\") AND (\"older adults\" OR elderly OR aging)"
+}

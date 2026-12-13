@@ -1,0 +1,12 @@
+[
+{"paper_id": "doi|10.1525/collabra.203", "rcs": 4, "reasoning": "Second-order meta-analysis of near/far transfer across cognitive training programs including WM training; useful background on the transfer debate but not specific to older adults.", "flag": null},
+{"paper_id": "doi|10.3758/s13423-016-1217-0", "rcs": 5, "reasoning": "Well-cited multi-level meta-analysis of n-back WM training transfer in healthy adults; directly on WM training but not focused on older adults.", "flag": null},
+{"paper_id": "doi|10.21203/rs.3.rs-8354945/v1", "rcs": 4, "reasoning": "Controlled trial of culturally adapted group cognitive training in Arabic-speaking older adults; correct population but general cognitive training, not WM-specific; recent preprint.", "flag": "recent_unindexed"},
+{"paper_id": "doi|10.17605/osf.io/kp3xf", "rcs": 5, "reasoning": "Preregistered RCT of adaptive complex-span WM training in middle-aged and older adults with active control; direct hit on topic but a protocol without results yet.", "flag": "recent_unindexed"},
+{"paper_id": "doi|10.1016/j.intell.2019.101386", "rcs": 7, "reasoning": "Comprehensive meta-analysis (m=43, N=2140) of WM training effects specifically in older adults, finding no far transfer; a direct, key reference for the query.", "flag": null},
+{"paper_id": "doi|10.1371/journal.pone.0024372", "rcs": 3, "reasoning": "Emotional vs neutral WM training study in young-adult sample; same intervention but different population and affective focus.", "flag": null},
+{"paper_id": "doi|10.6092/unibo/amsacta/8864", "rcs": 3, "reasoning": "Dataset from planning-skills cognitive training in 22 older adults; right population but planning rather than WM training, and only a data record.", "flag": "recent_unindexed"},
+{"paper_id": "doi|10.3389/fnagi.2017.00039", "rcs": 6, "reasoning": "Empirical comparison of WM training vs logic/planning training in healthy older adults assessing near and far transfer; directly relevant primary study, modest citations.", "flag": null},
+{"paper_id": "doi|10.1016/j.jml.2018.10.003", "rcs": 5, "reasoning": "Influential theoretical framework and meta-analysis of WM training as skill learning explaining limited transfer; core to WM training mechanisms but not age-specific.", "flag": null},
+{"paper_id": "doi|10.69849/p68tjv62", "rcs": 3, "reasoning": "Portuguese systematic review of virtual reality for physical and cognitive training in elderly; right population but VR/general training, not WM training.", "flag": "recent_unindexed"}
+]

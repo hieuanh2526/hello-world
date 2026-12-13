@@ -1,0 +1,803 @@
+{
+  "publication_year": {
+    "bins": [
+      {
+        "year": 2010,
+        "total": 1,
+        "highly_relevant": 1
+      },
+      {
+        "year": 2011,
+        "total": 1,
+        "highly_relevant": 0
+      },
+      {
+        "year": 2012,
+        "total": 4,
+        "highly_relevant": 1
+      },
+      {
+        "year": 2013,
+        "total": 3,
+        "highly_relevant": 0
+      },
+      {
+        "year": 2014,
+        "total": 2,
+        "highly_relevant": 2
+      },
+      {
+        "year": 2015,
+        "total": 0,
+        "highly_relevant": 0
+      },
+      {
+        "year": 2016,
+        "total": 1,
+        "highly_relevant": 0
+      },
+      {
+        "year": 2017,
+        "total": 4,
+        "highly_relevant": 0
+      },
+      {
+        "year": 2018,
+        "total": 1,
+        "highly_relevant": 0
+      },
+      {
+        "year": 2019,
+        "total": 2,
+        "highly_relevant": 1
+      },
+      {
+        "year": 2020,
+        "total": 0,
+        "highly_relevant": 0
+      },
+      {
+        "year": 2021,
+        "total": 2,
+        "highly_relevant": 0
+      },
+      {
+        "year": 2022,
+        "total": 0,
+        "highly_relevant": 0
+      },
+      {
+        "year": 2023,
+        "total": 0,
+        "highly_relevant": 0
+      },
+      {
+        "year": 2024,
+        "total": 1,
+        "highly_relevant": 0
+      },
+      {
+        "year": 2025,
+        "total": 1,
+        "highly_relevant": 0
+      },
+      {
+        "year": 2026,
+        "total": 17,
+        "highly_relevant": 0
+      }
+    ],
+    "year_min": 2010,
+    "year_max": 2026,
+    "pool": {
+      "count": 1520,
+      "year_min": 2025,
+      "year_max": 2026
+    }
+  },
+  "relevance_score": {
+    "bins": [
+      {
+        "rcs": 0,
+        "count": 0
+      },
+      {
+        "rcs": 1,
+        "count": 0
+      },
+      {
+        "rcs": 2,
+        "count": 2
+      },
+      {
+        "rcs": 3,
+        "count": 9
+      },
+      {
+        "rcs": 4,
+        "count": 8
+      },
+      {
+        "rcs": 5,
+        "count": 8
+      },
+      {
+        "rcs": 6,
+        "count": 8
+      },
+      {
+        "rcs": 7,
+        "count": 3
+      },
+      {
+        "rcs": 8,
+        "count": 1
+      },
+      {
+        "rcs": 9,
+        "count": 1
+      },
+      {
+        "rcs": 10,
+        "count": 0
+      }
+    ],
+    "mean": 4.72,
+    "ci_low": 4.22,
+    "ci_high": 5.23,
+    "n": 40
+  },
+  "discovery_curve": {
+    "points": [
+      {
+        "n": 40,
+        "y": 5
+      }
+    ],
+    "tau": 23.63,
+    "coverage_estimate": 0.816,
+    "ci_low": 0.664,
+    "ci_high": 0.969,
+    "estimated_total_relevant": 6.1,
+    "method": "sample_coverage",
+    "summary": "Estimated to have found about 5 relevant papers, approximately 82% of the relevant set (95% CI: 66-97%)."
+  },
+  "citation_network": {
+    "nodes": [
+      {
+        "id": "10.1177/0956797614548725",
+        "title": "Making Working Memory Work: A Meta-Analysis of Executive-Control and Working Memory Training in Older Adults",
+        "authors_short": "Julia Karbach, Paul Verhaeghen",
+        "year": 2014,
+        "venue": "Psychological Science",
+        "rcs": 9,
+        "citation_count": 707,
+        "doi_url": "https://doi.org/10.1177/0956797614548725",
+        "is_seed": false
+      },
+      {
+        "id": "10.1037/a0020683",
+        "title": "Working memory training in older adults: Evidence of transfer and maintenance effects.",
+        "authors_short": "Erika Borella, Barbara Carretti, Francesco Riboldi, & Rossana De Béni",
+        "year": 2010,
+        "venue": "Psychology and Aging",
+        "rcs": 8,
+        "citation_count": 401,
+        "doi_url": "https://doi.org/10.1037/a0020683",
+        "is_seed": false
+      },
+      {
+        "id": "10.1037/a0032982",
+        "title": "Working memory training and transfer in older adults: Effects of age, baseline performance, and training gains.",
+        "authors_short": "Katharina Zinke et al.",
+        "year": 2014,
+        "venue": "Developmental Psychology",
+        "rcs": 7,
+        "citation_count": 297,
+        "doi_url": "https://doi.org/10.1037/a0032982",
+        "is_seed": false
+      },
+      {
+        "id": "10.3758/s13421-012-0280-7",
+        "title": "Effects of working memory training in young and old adults",
+        "authors_short": "Claudia C. von Bastian, Nicolas Langer, Lutz Jäncke, & Klaus Oberauer",
+        "year": 2012,
+        "venue": "Memory & Cognition",
+        "rcs": 7,
+        "citation_count": 132,
+        "doi_url": "https://doi.org/10.3758/s13421-012-0280-7",
+        "is_seed": false
+      },
+      {
+        "id": "10.1016/j.intell.2019.101386",
+        "title": "Working memory training does not enhance older adults' cognitive skills: A comprehensive meta-analysis",
+        "authors_short": "Giovanni Sala et al.",
+        "year": 2019,
+        "venue": "Intelligence",
+        "rcs": 7,
+        "citation_count": 75,
+        "doi_url": "https://doi.org/10.1016/j.intell.2019.101386",
+        "is_seed": false
+      },
+      {
+        "id": "10.1016/j.brs.2016.04.001",
+        "title": "Older Adults Improve on Everyday Tasks after Working Memory Training and Neurostimulation",
+        "authors_short": "Jaclyn A. Stephens, Marian E. Berryhill",
+        "year": 2016,
+        "venue": "Brain stimulation",
+        "rcs": 6,
+        "citation_count": 146,
+        "doi_url": "https://doi.org/10.1016/j.brs.2016.04.001",
+        "is_seed": false
+      },
+      {
+        "id": "10.1177/0956797617698139",
+        "title": "Direct-Current Stimulation Does Little to Improve the Outcome of Working Memory Training in Older Adults",
+        "authors_short": "Jonna Nilsson, Alexander V. Lebedev, Anders Rydström, & Martin Lövdén",
+        "year": 2017,
+        "venue": "Psychological Science",
+        "rcs": 6,
+        "citation_count": 130,
+        "doi_url": "https://doi.org/10.1177/0956797617698139",
+        "is_seed": false
+      },
+      {
+        "id": "10.1002/gps.3859",
+        "title": "Gains in language comprehension relating to working memory training in healthy older adults",
+        "authors_short": "Barbara Carretti, Erika Borella, Michela Zavagnin, & Rossana De Béni",
+        "year": 2012,
+        "venue": "International Journal of Geriatric Psychiatry",
+        "rcs": 6,
+        "citation_count": 120,
+        "doi_url": "https://doi.org/10.1002/gps.3859",
+        "is_seed": false
+      },
+      {
+        "id": "10.3389/fnagi.2017.00039",
+        "title": "Comparison of Cognitive Change after Working Memory Training and Logic and Planning Training in Healthy Older Adults",
+        "authors_short": "Vina M. Goghari, Linette Lawlor‐Savage",
+        "year": 2017,
+        "venue": "Frontiers in Aging Neuroscience",
+        "rcs": 6,
+        "citation_count": 45,
+        "doi_url": "https://doi.org/10.3389/fnagi.2017.00039",
+        "is_seed": false
+      },
+      {
+        "id": "10.1002/hbm.25337",
+        "title": "Age differences in functional network reconfiguration with working memory training",
+        "authors_short": "Alexandru D. Iordan et al.",
+        "year": 2021,
+        "venue": "Human Brain Mapping",
+        "rcs": 6,
+        "citation_count": 28,
+        "doi_url": "https://doi.org/10.1002/hbm.25337",
+        "is_seed": false
+      },
+      {
+        "id": "10.1016/j.bbr.2026.116351",
+        "title": "Working memory training in older adults: Load- and phase-dependent changes in brain activation",
+        "authors_short": "Samantha Maltezos et al.",
+        "year": 2026,
+        "venue": "Behavioural Brain Research",
+        "rcs": 6,
+        "citation_count": 0,
+        "doi_url": "https://doi.org/10.1016/j.bbr.2026.116351",
+        "is_seed": false
+      },
+      {
+        "id": "10.3390/jintelligence14070124",
+        "title": "Cognitive and Psychological Transfer Effects of Length-Dependent Working Memory Training in Healthy Older Adults",
+        "authors_short": "Caterina Padulo et al.",
+        "year": 2026,
+        "venue": "Journal of Intelligence",
+        "rcs": 6,
+        "citation_count": 0,
+        "doi_url": "https://doi.org/10.3390/jintelligence14070124",
+        "is_seed": false
+      },
+      {
+        "id": "10.21203/rs.3.rs-9156758/v1",
+        "title": "The Role of Inhibitory Control in Moderating Working Memory Training Transfer: Evidence from a Preregistered Trial with Older Adults",
+        "authors_short": "Anja Pahor, Morgan Gomez, Susanne M. Jaeggi, & Aaron R. Seitz",
+        "year": 2026,
+        "venue": "Research Square",
+        "rcs": 6,
+        "citation_count": 0,
+        "doi_url": "https://doi.org/10.21203/rs.3.rs-9156758/v1",
+        "is_seed": false
+      },
+      {
+        "id": "10.1037/a0027473",
+        "title": "Is working memory training effective?",
+        "authors_short": "Zach Shipstead, Thomas S. Redick, & Randall W Engle",
+        "year": 2012,
+        "venue": "Psychological Bulletin",
+        "rcs": 5,
+        "citation_count": 1314,
+        "doi_url": "https://doi.org/10.1037/a0027473",
+        "is_seed": false
+      },
+      {
+        "id": "10.3758/s13423-016-1217-0",
+        "title": "Working memory training revisited: A multi-level meta-analysis of n-back training studies",
+        "authors_short": "Anna Soveri et al.",
+        "year": 2017,
+        "venue": "Psychonomic Bulletin & Review",
+        "rcs": 5,
+        "citation_count": 422,
+        "doi_url": "https://doi.org/10.3758/s13423-016-1217-0",
+        "is_seed": false
+      },
+      {
+        "id": "10.1016/j.jml.2018.10.003",
+        "title": "Working memory training involves learning new skills",
+        "authors_short": "Susan Elizabeth Gathercole, Darren Lee Dunning, Joni Holmes, & Dennis Graham Norris",
+        "year": 2018,
+        "venue": "Journal of Memory and Language",
+        "rcs": 5,
+        "citation_count": 285,
+        "doi_url": "https://doi.org/10.1016/j.jml.2018.10.003",
+        "is_seed": false
+      },
+      {
+        "id": "10.3389/fnhum.2021.605213",
+        "title": "Working Memory Training Effects on White Matter Integrity in Young and Older Adults",
+        "authors_short": "Sabine Dziemian et al.",
+        "year": 2021,
+        "venue": "Frontiers in Human Neuroscience",
+        "rcs": 5,
+        "citation_count": 33,
+        "doi_url": "https://doi.org/10.3389/fnhum.2021.605213",
+        "is_seed": false
+      },
+      {
+        "id": "10.3758/s13415-026-01408-2",
+        "title": "Boosting brainpower in ageing: Task-specific and transfer effects of tDCS-enhanced working memory training",
+        "authors_short": "Esteban León-Correa et al.",
+        "year": 2026,
+        "venue": "Cognitive Affective & Behavioral Neuroscience",
+        "rcs": 5,
+        "citation_count": 1,
+        "doi_url": "https://doi.org/10.3758/s13415-026-01408-2",
+        "is_seed": false
+      },
+      {
+        "id": "W7167311046",
+        "title": "Predicting Working Memory Training Gain in Younger and Older Adults: An Individual Differences Approach",
+        "authors_short": "Susanne M. Jaeggi, Rachel N. Smith-Peirce, & Q B Do",
+        "year": 2026,
+        "venue": "OSF Preprints (OSF Preprints)",
+        "rcs": 5,
+        "citation_count": 0,
+        "doi_url": null,
+        "is_seed": false
+      },
+      {
+        "id": "10.3390/brainsci16080865",
+        "title": "Feasibility of Gamified EEG Neurofeedback Combined with Adaptive Working-Memory Training in Older Adults: A Pilot Study",
+        "authors_short": "Ping-Chen Tsai, Kea-Tiong Tang, Asangaedem Akpan, & Heba Lakany",
+        "year": 2026,
+        "venue": "Brain Sciences",
+        "rcs": 5,
+        "citation_count": 0,
+        "doi_url": "https://doi.org/10.3390/brainsci16080865",
+        "is_seed": false
+      },
+      {
+        "id": "10.17605/osf.io/kp3xf",
+        "title": "Working memory training and its transfer to space-time perception in typical aging adults: a mnemonic mediation approach",
+        "authors_short": "Floryne Riedl, Quentin Hallez",
+        "year": 2026,
+        "venue": "Open Science Framework",
+        "rcs": 5,
+        "citation_count": 0,
+        "doi_url": "https://doi.org/10.17605/osf.io/kp3xf",
+        "is_seed": false
+      },
+      {
+        "id": "10.1037/a0029082",
+        "title": "No evidence of intelligence improvement after working memory training: A randomized, placebo-controlled study.",
+        "authors_short": "Thomas S. Redick et al.",
+        "year": 2013,
+        "venue": "Journal of Experimental Psychology General",
+        "rcs": 4,
+        "citation_count": 765,
+        "doi_url": "https://doi.org/10.1037/a0029082",
+        "is_seed": false
+      },
+      {
+        "id": "10.1525/collabra.203",
+        "title": "Near and Far Transfer in Cognitive Training: A Second-Order Meta-Analysis",
+        "authors_short": "Giovanni Sala et al.",
+        "year": 2019,
+        "venue": "Collabra Psychology",
+        "rcs": 4,
+        "citation_count": 360,
+        "doi_url": "https://doi.org/10.1525/collabra.203",
+        "is_seed": false
+      },
+      {
+        "id": "10.1038/s41746-026-02478-9",
+        "title": "Meta-analysis of computerised working memory training: behavioural gains, training parameters, transfer mechanisms, and neural correlates",
+        "authors_short": "Geng Li, Yang Liu, & Antao Chen Antao Chen",
+        "year": 2026,
+        "venue": "npj Digital Medicine",
+        "rcs": 4,
+        "citation_count": 5,
+        "doi_url": "https://doi.org/10.1038/s41746-026-02478-9",
+        "is_seed": false
+      },
+      {
+        "id": "W7250489495",
+        "title": "Cognitive enhancement in aging: the benefits of a working memory training for typically-aging older adults.",
+        "authors_short": "CAMILLA LEROSE",
+        "year": 2024,
+        "venue": "Padova Digital University Archive (Ateneo di Padova)",
+        "rcs": 4,
+        "citation_count": 0,
+        "doi_url": null,
+        "is_seed": false
+      },
+      {
+        "id": "10.12677/ap.2025.157419",
+        "title": "Research Progress on Working Memory Training for the Elderly",
+        "authors_short": "翠仪 颜",
+        "year": 2025,
+        "venue": "Advances in Psychology",
+        "rcs": 4,
+        "citation_count": 0,
+        "doi_url": "https://doi.org/10.12677/ap.2025.157419",
+        "is_seed": false
+      },
+      {
+        "id": "10.25365/thesis.82522",
+        "title": "Development and evaluation of a cognitive training application for older adults",
+        "authors_short": "Yujin Choi",
+        "year": 2026,
+        "venue": "University of Vienna",
+        "rcs": 4,
+        "citation_count": 0,
+        "doi_url": "https://doi.org/10.25365/thesis.82522",
+        "is_seed": false
+      },
+      {
+        "id": "10.21203/rs.3.rs-9616028/v1",
+        "title": "Working Memory Training Across the Senses: A Systematic Review",
+        "authors_short": "William Fredborg, Nira Cedrés, & Jonas Olofsson",
+        "year": 2026,
+        "venue": "Research Square",
+        "rcs": 4,
+        "citation_count": 0,
+        "doi_url": "https://doi.org/10.21203/rs.3.rs-9616028/v1",
+        "is_seed": false
+      },
+      {
+        "id": "10.21203/rs.3.rs-8354945/v1",
+        "title": "Group-Based Cognitive Training in Non-WEIRD Older Adults",
+        "authors_short": "Anat Mulla Haj et al.",
+        "year": 2026,
+        "venue": "Research Square",
+        "rcs": 4,
+        "citation_count": 0,
+        "doi_url": "https://doi.org/10.21203/rs.3.rs-8354945/v1",
+        "is_seed": false
+      },
+      {
+        "id": "10.1177/0956797613492984",
+        "title": "Working Memory Training May Increase Working Memory Capacity but Not Fluid Intelligence",
+        "authors_short": "Tyler L. Harrison et al.",
+        "year": 2013,
+        "venue": "Psychological Science",
+        "rcs": 3,
+        "citation_count": 379,
+        "doi_url": "https://doi.org/10.1177/0956797613492984",
+        "is_seed": false
+      },
+      {
+        "id": "10.1037/dev0000265",
+        "title": "Working memory training in typically developing children: A meta-analysis of the available evidence.",
+        "authors_short": "Giovanni Sala, Fernand R. Gobet",
+        "year": 2017,
+        "venue": "Developmental Psychology",
+        "rcs": 3,
+        "citation_count": 285,
+        "doi_url": "https://doi.org/10.1037/dev0000265",
+        "is_seed": false
+      },
+      {
+        "id": "10.1371/journal.pone.0063614",
+        "title": "Failure of Working Memory Training to Enhance Cognition or Intelligence",
+        "authors_short": "Todd W. Thompson et al.",
+        "year": 2013,
+        "venue": "PLoS ONE",
+        "rcs": 3,
+        "citation_count": 265,
+        "doi_url": "https://doi.org/10.1371/journal.pone.0063614",
+        "is_seed": false
+      },
+      {
+        "id": "10.1371/journal.pone.0024372",
+        "title": "Extending Brain-Training to the Affective Domain: Increasing Cognitive and Affective Executive Control through Emotional Working Memory Training",
+        "authors_short": "Susanne Schweizer, Adam Hampshire, & Tim Dalgleish",
+        "year": 2011,
+        "venue": "PLoS ONE",
+        "rcs": 3,
+        "citation_count": 245,
+        "doi_url": "https://doi.org/10.1371/journal.pone.0024372",
+        "is_seed": false
+      },
+      {
+        "id": "10.3758/s13423-025-02773-8",
+        "title": "Broad and sustained transfer effects of executive n-back working memory training",
+        "authors_short": "Dan-Yi Cao et al.",
+        "year": 2026,
+        "venue": "Psychonomic Bulletin & Review",
+        "rcs": 3,
+        "citation_count": 1,
+        "doi_url": "https://doi.org/10.3758/s13423-025-02773-8",
+        "is_seed": false
+      },
+      {
+        "id": "10.1016/b978-0-443-44982-6.00013-2",
+        "title": "Working memory training",
+        "authors_short": "Christos Constantinidis",
+        "year": 2026,
+        "venue": "Elsevier eBooks",
+        "rcs": 3,
+        "citation_count": 0,
+        "doi_url": "https://doi.org/10.1016/b978-0-443-44982-6.00013-2",
+        "is_seed": false
+      },
+      {
+        "id": "W7152939414",
+        "title": "Transferable working memory training via diverse tasks and bridging",
+        "authors_short": "Gangyao Yang",
+        "year": 2026,
+        "venue": "OSF Preprints (OSF Preprints)",
+        "rcs": 3,
+        "citation_count": 0,
+        "doi_url": null,
+        "is_seed": false
+      },
+      {
+        "id": "10.6092/unibo/amsacta/8864",
+        "title": "Dataset about Cognitive Training of Planning Skills in Older Adults",
+        "authors_short": "Mauro Gáspari, Sara Zuppiroli",
+        "year": 2026,
+        "venue": null,
+        "rcs": 3,
+        "citation_count": 0,
+        "doi_url": "https://doi.org/10.6092/unibo/amsacta/8864",
+        "is_seed": false
+      },
+      {
+        "id": "10.69849/p68tjv62",
+        "title": "A realidade virtual no treinamento físico e cognitivo de idosos: uma revisão sistemática.",
+        "authors_short": "Camila Brito de Souza, Rosana Pimenta Carvalho de Souza, & Solange Ferreira Tavares",
+        "year": 2026,
+        "venue": "Revista fisio&terapia",
+        "rcs": 3,
+        "citation_count": 0,
+        "doi_url": "https://doi.org/10.69849/p68tjv62",
+        "is_seed": false
+      },
+      {
+        "id": "10.1016/j.intell.2012.07.004",
+        "title": "Working memory training does not improve intelligence in healthy young adults",
+        "authors_short": "Weng-Tink Chooi, Lee A. Thompson",
+        "year": 2012,
+        "venue": "Intelligence",
+        "rcs": 2,
+        "citation_count": 257,
+        "doi_url": "https://doi.org/10.1016/j.intell.2012.07.004",
+        "is_seed": false
+      },
+      {
+        "id": "10.1016/j.intell.2026.102059",
+        "title": "Differences in working memory training tasks for improving fluid intelligence in typically developing children: The mediation effect of inhibitory control",
+        "authors_short": "Yan Hong, Renlai Zhou",
+        "year": 2026,
+        "venue": "Intelligence",
+        "rcs": 2,
+        "citation_count": 0,
+        "doi_url": "https://doi.org/10.1016/j.intell.2026.102059",
+        "is_seed": false
+      }
+    ],
+    "edges": [],
+    "node_count": 40,
+    "edge_count": 0
+  },
+  "theme_treemap": {
+    "themes": [
+      {
+        "name": "Cognitive Abilities And Testing",
+        "value": 37,
+        "paper_ids": [
+          "W7250489495",
+          "10.1037/a0027473",
+          "10.12677/ap.2025.157419",
+          "10.1016/b978-0-443-44982-6.00013-2",
+          "10.1177/0956797614548725",
+          "10.1037/a0020683",
+          "10.1016/j.bbr.2026.116351",
+          "W7152939414",
+          "10.1016/j.brs.2016.04.001",
+          "10.1177/0956797613492984",
+          "W7167311046",
+          "10.1016/j.intell.2026.102059",
+          "10.1002/gps.3859",
+          "10.1371/journal.pone.0063614",
+          "10.3390/jintelligence14070124",
+          "10.3758/s13423-025-02773-8",
+          "10.1177/0956797617698139",
+          "10.1016/j.intell.2012.07.004",
+          "10.3758/s13415-026-01408-2",
+          "10.3389/fnhum.2021.605213"
+        ]
+      },
+      {
+        "name": "Cognitive Functions And Memory",
+        "value": 36,
+        "paper_ids": [
+          "W7250489495",
+          "10.1037/a0027473",
+          "10.12677/ap.2025.157419",
+          "10.1016/b978-0-443-44982-6.00013-2",
+          "10.1177/0956797614548725",
+          "10.1037/a0020683",
+          "10.1016/j.bbr.2026.116351",
+          "W7152939414",
+          "10.1016/j.brs.2016.04.001",
+          "10.1177/0956797613492984",
+          "W7167311046",
+          "10.1002/gps.3859",
+          "10.1371/journal.pone.0063614",
+          "10.3390/jintelligence14070124",
+          "10.3758/s13423-025-02773-8",
+          "10.1177/0956797617698139",
+          "10.1016/j.intell.2012.07.004",
+          "10.3758/s13415-026-01408-2",
+          "10.3389/fnhum.2021.605213",
+          "10.1037/a0029082"
+        ]
+      },
+      {
+        "name": "Working Memory Training",
+        "value": 35,
+        "paper_ids": [
+          "W7250489495",
+          "10.1037/a0027473",
+          "10.12677/ap.2025.157419",
+          "10.1016/b978-0-443-44982-6.00013-2",
+          "10.1177/0956797614548725",
+          "10.1037/a0020683",
+          "10.1016/j.bbr.2026.116351",
+          "W7152939414",
+          "10.1016/j.brs.2016.04.001",
+          "10.1177/0956797613492984",
+          "W7167311046",
+          "10.1016/j.intell.2026.102059",
+          "10.1002/gps.3859",
+          "10.1371/journal.pone.0063614",
+          "10.3390/jintelligence14070124",
+          "10.3758/s13423-025-02773-8",
+          "10.1177/0956797617698139",
+          "10.1016/j.intell.2012.07.004",
+          "10.3758/s13415-026-01408-2",
+          "10.3389/fnhum.2021.605213"
+        ]
+      },
+      {
+        "name": "Older Adults",
+        "value": 26,
+        "paper_ids": [
+          "W7250489495",
+          "10.12677/ap.2025.157419",
+          "10.1016/b978-0-443-44982-6.00013-2",
+          "10.1177/0956797614548725",
+          "10.1037/a0020683",
+          "10.1016/j.bbr.2026.116351",
+          "10.1016/j.brs.2016.04.001",
+          "W7167311046",
+          "10.1002/gps.3859",
+          "10.3390/jintelligence14070124",
+          "10.1177/0956797617698139",
+          "10.3758/s13415-026-01408-2",
+          "10.3389/fnhum.2021.605213",
+          "10.25365/thesis.82522",
+          "10.1002/hbm.25337",
+          "10.1037/a0032982",
+          "10.3390/brainsci16080865",
+          "10.3758/s13421-012-0280-7",
+          "10.21203/rs.3.rs-9156758/v1",
+          "10.1525/collabra.203"
+        ]
+      },
+      {
+        "name": "Cognitive Training",
+        "value": 22,
+        "paper_ids": [
+          "W7250489495",
+          "10.1037/a0027473",
+          "10.12677/ap.2025.157419",
+          "10.1016/b978-0-443-44982-6.00013-2",
+          "10.1177/0956797614548725",
+          "10.1016/j.bbr.2026.116351",
+          "W7152939414",
+          "10.1016/j.brs.2016.04.001",
+          "10.1177/0956797613492984",
+          "10.1002/gps.3859",
+          "10.3758/s13423-025-02773-8",
+          "10.1177/0956797617698139",
+          "10.3389/fnhum.2021.605213",
+          "10.1037/a0029082",
+          "10.25365/thesis.82522",
+          "10.21203/rs.3.rs-9616028/v1",
+          "10.1525/collabra.203",
+          "10.21203/rs.3.rs-8354945/v1",
+          "10.1016/j.intell.2019.101386",
+          "10.6092/unibo/amsacta/8864"
+        ]
+      },
+      {
+        "name": "Transfer Of Training",
+        "value": 14,
+        "paper_ids": [
+          "10.1037/a0027473",
+          "W7152939414",
+          "10.1177/0956797613492984",
+          "W7167311046",
+          "10.1371/journal.pone.0063614",
+          "10.1016/j.intell.2012.07.004",
+          "10.3758/s13415-026-01408-2",
+          "10.1037/a0029082",
+          "10.21203/rs.3.rs-9156758/v1",
+          "10.1038/s41746-026-02478-9",
+          "10.1525/collabra.203",
+          "10.17605/osf.io/kp3xf",
+          "10.3389/fnagi.2017.00039",
+          "10.1016/j.jml.2018.10.003"
+        ]
+      },
+      {
+        "name": "Fluid Intelligence",
+        "value": 13,
+        "paper_ids": [
+          "10.1037/a0027473",
+          "10.1037/a0020683",
+          "10.1177/0956797613492984",
+          "10.1016/j.intell.2026.102059",
+          "10.1371/journal.pone.0063614",
+          "10.1016/j.intell.2012.07.004",
+          "10.1037/a0029082",
+          "10.1037/a0032982",
+          "10.1037/dev0000265",
+          "10.3758/s13423-016-1217-0",
+          "10.1016/j.intell.2019.101386",
+          "10.1371/journal.pone.0024372",
+          "10.1016/j.jml.2018.10.003"
+        ]
+      },
+      {
+        "name": "Aging And Gerontology Research",
+        "value": 11,
+        "paper_ids": [
+          "W7250489495",
+          "10.1177/0956797614548725",
+          "10.1037/a0020683",
+          "W7167311046",
+          "10.1002/gps.3859",
+          "10.3390/jintelligence14070124",
+          "10.1037/a0032982",
+          "10.3758/s13421-012-0280-7",
+          "10.1016/j.intell.2019.101386",
+          "10.6092/unibo/amsacta/8864",
+          "10.3389/fnagi.2017.00039"
+        ]
+      }
+    ],
+    "total_papers": 40
+  }
+}
