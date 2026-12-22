@@ -34,6 +34,7 @@ Nhận `.md`, `.txt`, `.docx` (kể cả chú thích chân trang), chỉ cần P
 - một bộ *Toàn tập* bị dẫn theo nhiều năm xuất bản;
 - câu trích dài trong ngoặc kép mà đoạn văn không có nguồn;
 - trích dẫn (Tác giả, năm) không có trong danh mục;
+- nguồn dẫn gián tiếp ("dẫn theo", "as cited in") nên thay bằng nguyên tác;
 - viết lẫn "tr.12" và "tr. 12", "t.3" và "tập 3".
 
 Kết quả là gợi ý để người xem lại, vì script chỉ nhận mẫu chữ. Nó có thể báo nhầm hoặc bỏ sót, và không cho biết trích dẫn có đúng nội dung hay không. Đọc từng cảnh báo trong ngữ cảnh rồi mới báo cho người dùng. Bộ *Toàn tập* có năm xuất bản khác nhau theo tập, nên cảnh báo nhiều năm chỉ là lời nhắc kiểm tra có trộn hai lần xuất bản không.

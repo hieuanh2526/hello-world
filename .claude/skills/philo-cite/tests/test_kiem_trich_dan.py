@@ -50,6 +50,12 @@ class T(unittest.TestCase):
         self.assertEqual(kinds(t.replace("Lê C", "Lê Cường")), ["Không thấy trong danh mục"])
         self.assertEqual(kinds("Sự kiện (tháng 5 năm 1968) lớn.\n\nReferences\n\nX (2000)."), [])
 
+    def test_gian_tiep(self):
+        t = "Có người nghĩ vậy (Hall and Johnson 1998, as cited in Kant 1998).\n\nReferences\n\nKant, I. (1998). X."
+        self.assertEqual(kinds(t), ["Dẫn qua nguồn trung gian"])
+        self.assertEqual(kinds(t.replace("in Kant", "in Hume")),
+                         ["Dẫn qua nguồn trung gian", "Không thấy trong danh mục"])
+
     def test_dau_cho_va_kieu(self):
         self.assertEqual(kinds("Theo ông [CẦN NGUỒN: về tự do]."), ["Dấu chờ còn sót"])
         self.assertEqual(kinds("A, tr.1.\n\nB, tr. 2."), ["Cách viết số trang không thống nhất"])

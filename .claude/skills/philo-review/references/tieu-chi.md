@@ -12,6 +12,14 @@ Dùng làm câu hỏi khi đọc, không phải bảng để điền hết. Ch�
 - Phản bác mạnh nhất có mặt không? Nếu không, nó là gì?
 - Bỏ bài này đi thì cuộc tranh luận mất gì?
 
+**Khi bài nêu một nguyên tắc hay định nghĩa trung tâm**, kiểm câu chữ của nó như kiểm một điều luật, vì đây là chỗ người phản biện giỏi đánh trước:
+- Áp đúng câu chữ vào từng ví dụ của bài: có ra đúng phán quyết bài đưa không? Để ý các từ như "rõ ràng", "chứng minh được".
+- Các vế có độc lập không? Với mỗi vế, bài có ví dụ nào chỉ vế đó xử lý được không?
+- Đổi độ mịn của mô tả ("một phép kiểm tra nào đó" và "phép kiểm tra này") thì kết quả có đổi không?
+- Lập luận cho nguyên tắc có phủ hết các ca mà nguyên tắc được dùng không?
+- Điều kiện bác bỏ mà bài nêu có thể xảy ra thật không?
+- Câu hỏi ở tóm tắt có được trả lời bằng ít nhất một ca trọn vẹn không?
+
 ## Tầng 2. Cấu trúc
 - Đảo hai mục có hỏng gì không? Không hỏng nghĩa là chưa có tiến triển.
 - Mỗi lời hứa ở mở đầu được thực hiện ở đâu? Lập bảng hứa – làm.

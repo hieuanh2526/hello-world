@@ -32,6 +32,7 @@ PAREN = re.compile(r"\(([^()]*\b" + YEAR + r"[a-z]?\b[^()]*)\)")
 CITE = re.compile(
     r"(?:^|;)\s*(?:xem|see|dẫn theo|cf\.)?\s*([^\W\d_][^,;:\d]*?),?\s+(?:"
     + YEAR + r"\s*/\s*)?(" + YEAR + r")[a-z]?(?=\s*(?:[,;:]|$))", re.I)
+INDIRECT = re.compile(r"\b(?:as cited in|cited in|qtd\. in|quoted in|dẫn theo|trích theo)\b", re.I)
 REFS = re.compile(
     r"^\W*(?:[IVX\d]+\.\s*)?(?:danh mục\s+)?(?:tài liệu tham khảo|references|bibliography|works cited)\W*$",
     re.I)
@@ -145,9 +146,15 @@ def check(paras, min_quote=12):
             q = next(g for g in m.groups() if g)
             if len(q.split()) >= min_quote and not SOURCED.search(clean.replace(m.group(), " ")):
                 found.append(("Câu trích chưa thấy nguồn", where, short(q)))
+        for p in PAREN.finditer(clean):
+            if INDIRECT.search(p.group(1)):
+                found.append(("Dẫn qua nguồn trung gian", where, f"({short(p.group(1))})"))
         if refs:
             for p in PAREN.finditer(clean):
-                for name, year in CITE.findall(p.group(1)):
+                # Nguồn gốc của trích dẫn gián tiếp không cần có trong danh mục
+                m = INDIRECT.search(p.group(1))
+                cited = p.group(1)[m.end():] if m else p.group(1)
+                for name, year in CITE.findall(cited):
                     first = re.split(r"\s+(?:và|and|&|et al|cộng sự)\b|,", name.strip())[0]
                     words = re.findall(r"[^\W\d_]{2,}", first)
                     if not words or not name.strip()[0].isupper():
