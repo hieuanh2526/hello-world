@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "extraKnownMarketplaces": {
+    "research-scholar-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "Yash-Kavaiya/research-scholar-agent-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "research-scholar@research-scholar-agent-skills": true
+  }
+}
