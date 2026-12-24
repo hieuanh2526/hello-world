@@ -1,0 +1,21 @@
+{
+  "source_page_id": "SRC-P0067",
+  "sequence_index": 67,
+  "printed_page_label": "67",
+  "physical_pdf_page": 67,
+  "source_asset_id": "SRC001",
+  "source_locator": "scan.pdf#page=67",
+  "status": "QA_PASS",
+  "qa_status": "PASS",
+  "first_words": "đấu tranh chống giặc ngoại xâm",
+  "last_words": "chối cãi được",
+  "has_footnotes": true,
+  "footnote_count": 2,
+  "semantic_model_ref": "semantic/page_0067.json",
+  "uncertainties": [],
+  "qa_notes": [
+    "Footnote markers verified visually.",
+    "Rendered page checked for clipping."
+  ],
+  "state_history": []
+}

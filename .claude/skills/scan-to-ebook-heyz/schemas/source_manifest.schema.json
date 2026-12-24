@@ -1,0 +1,235 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openai.local/scan-to-ebook/v1.1/source_manifest.schema.json",
+  "title": "Scan-to-Ebook Source Manifest v1.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "document_id",
+    "manifest_version",
+    "source_type",
+    "source_assets",
+    "pages"
+  ],
+  "properties": {
+    "document_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "manifest_version": {
+      "const": "1.1"
+    },
+    "source_type": {
+      "enum": [
+        "photos",
+        "scan_pdf",
+        "hybrid"
+      ]
+    },
+    "title": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_assets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source_asset"
+      }
+    },
+    "pages": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/page_record"
+      }
+    },
+    "expected_sequence_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "$defs": {
+    "source_asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset_id",
+        "path",
+        "mime_type"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mime_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        },
+        "role": {
+          "enum": [
+            "PRIMARY",
+            "SUPPLEMENT",
+            "MISSING_PAGE_REPLACEMENT",
+            "REFERENCE"
+          ]
+        },
+        "authority_rank": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "page_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_page_id",
+        "sequence_index",
+        "printed_page_label",
+        "status",
+        "qa_status"
+      ],
+      "properties": {
+        "source_page_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sequence_index": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "printed_page_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "physical_pdf_page": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "source_asset_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_locator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "INGESTED",
+            "NORMALIZED",
+            "READ",
+            "TRANSCRIBED",
+            "RECONSTRUCTED",
+            "QA_PASS",
+            "MERGED",
+            "MASTER_VERIFIED",
+            "REVIEW",
+            "BLOCKED",
+            "MISSING",
+            "CONFLICT"
+          ]
+        },
+        "qa_status": {
+          "enum": [
+            "PENDING",
+            "PASS",
+            "REVIEW",
+            "BLOCKED",
+            "N/A"
+          ]
+        },
+        "first_words": {
+          "type": "string"
+        },
+        "last_words": {
+          "type": "string"
+        },
+        "has_footnotes": {
+          "type": "boolean"
+        },
+        "footnote_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "semantic_model_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "uncertainties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "qa_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "state_history": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "state",
+              "timestamp"
+            ],
+            "properties": {
+              "state": {
+                "type": "string"
+              },
+              "timestamp": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

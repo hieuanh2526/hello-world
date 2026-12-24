@@ -1,0 +1,14 @@
+{
+  "release_version": "1.1.0",
+  "document_id": "DOC_SCAN_001",
+  "created_at": null,
+  "artifacts": [],
+  "gates": {
+    "source_fidelity": "REVIEW",
+    "master_continuity": "REVIEW",
+    "pdf_integrity": "REVIEW",
+    "ebook_navigation": "N/A",
+    "heyzine_p0": "N/A",
+    "mobile_release": "N/A"
+  }
+}
