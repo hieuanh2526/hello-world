@@ -120,8 +120,9 @@ Cross-country development (GDP per capita, poverty, education, health):
 US labor (CES, CPS, JOLTS, OES):
 └── BLS Public Data API via `bls` package. Register for a key for >25 series/day.
 
-OECD panels (Main Economic Indicators, OECD.Stat):
-└── `pandasdmx` against the OECD SDMX endpoint. No key.
+OECD panels (national accounts, main economic indicators):
+└── `requests` against the Data Explorer API, sdmx.oecd.org. No key; 60 downloads/hour.
+    OECD.Stat (stats.oecd.org) and its dataset codes were retired on 1 July 2024.
 
 IMF:
 └── IFS, WEO, BOP via `imf-reader` (formerly `imfpy`) or direct SDMX with pandasdmx.
@@ -209,7 +210,7 @@ print(f"Pipeline complete. Vintage = {VINTAGE}")
   - `examples/run_all.py` — master orchestration script
   - `examples/fetch_fred.py` — vintage-aware FRED fetcher
   - `examples/fetch_worldbank.py` — World Bank country-year panel
-  - `examples/fetch_oecd_sdmx.py` — OECD via SDMX/pandasdmx
+  - `examples/fetch_oecd_sdmx.py` — OECD Data Explorer API (SDMX, CSV output)
   - `examples/fetch_bls.py` — BLS Public Data API
   - `examples/build_panel.py` — combine sources, validate schema, write parquet
   - `examples/source_codebook.csv` — example provenance log
@@ -258,7 +259,7 @@ data/cache/
 - [FRED API](https://fred.stlouisfed.org/docs/api/fred/)
 - [World Bank Indicators API](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589)
 - [BLS Public Data API](https://www.bls.gov/developers/)
-- [OECD SDMX](https://data.oecd.org/api/)
+- [OECD Data Explorer API](https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html)
 - [IMF Data Services](https://data.imf.org/api/help)
 - [Eurostat REST API](https://ec.europa.eu/eurostat/web/main/data/web-services)
 

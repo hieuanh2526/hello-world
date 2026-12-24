@@ -89,24 +89,23 @@ Watch-outs:
 
 ## 4. OECD via SDMX
 
+OECD.Stat (`stats.oecd.org`) was shut down on 1 July 2024. Use the Data Explorer API; the old dataset codes (`QNA`, `MEI`) no longer work.
+
 ```python
-import pandasdmx as sdmx
+import io, pandas as pd, requests
 
-oecd = sdmx.Request("OECD")
-
-# Discover the dataset structure
-dataflows = oecd.dataflow().dataflow
-
-# Fetch Quarterly National Accounts
-key = dict(LOCATION = ["USA", "GBR", "DEU"],
-           SUBJECT  = "B1_GE",     # GDP at market prices
-           MEASURE  = "VPVOBARSA",  # Volume, percentage change, annual rate
-           FREQUENCY = "Q")
-data_msg = oecd.data("QNA", key = key, params = {"startTime": "2000"})
-df = sdmx.to_pandas(data_msg).reset_index()
+# {agency},{dataflow},{version}/{key}
+url = ("https://sdmx.oecd.org/public/rest/data/"
+       "OECD.SDD.NAD,DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_OECD,1.1/"
+       "Q..USA+GBR+DEU...B1GQ......G1.")   # G1 = growth on previous quarter
+r = requests.get(url, timeout=60, params={
+    "startPeriod": "2000-Q1", "dimensionAtObservation": "AllDimensions",
+    "format": "csvfile"})                    # csvfilewithlabels adds names
+r.raise_for_status()
+df = pd.read_csv(io.StringIO(r.text))
 ```
 
-For OECD codes, browse https://stats.oecd.org or https://data-viewer.oecd.org.
+Find other series at https://data-explorer.oecd.org: filter the table, then copy the query under "Developer API". Limit: 60 data downloads per hour, so cache.
 
 ## 5. BLS Patterns
 
