@@ -1,0 +1,58 @@
+{
+  "model_version": "1.1",
+  "source_page_id": "SRC-P0067",
+  "sequence_index": 67,
+  "printed_page_label": "67",
+  "page_size": {
+    "width": 595.28,
+    "height": 841.89,
+    "unit": "pt"
+  },
+  "language": "vi",
+  "blocks": [
+    {
+      "block_id": "B001",
+      "order": 1,
+      "type": "PARAGRAPH",
+      "text": "đấu tranh chống giặc ngoại xâm …",
+      "bbox_normalized": {
+        "x": 0.11,
+        "y": 0.12,
+        "w": 0.78,
+        "h": 0.18
+      },
+      "style": {
+        "bold": false,
+        "italic": false,
+        "superscript": false,
+        "level": null
+      },
+      "footnote_marker": null,
+      "confidence": 0.99,
+      "uncertainty": null,
+      "source_evidence": "scan.pdf#page=67"
+    },
+    {
+      "block_id": "B002",
+      "order": 2,
+      "type": "FOOTNOTE",
+      "text": "Ví dụ chú thích nguồn.",
+      "bbox_normalized": {
+        "x": 0.11,
+        "y": 0.83,
+        "w": 0.78,
+        "h": 0.08
+      },
+      "style": {
+        "bold": false,
+        "italic": false,
+        "superscript": false,
+        "level": null
+      },
+      "footnote_marker": "1",
+      "confidence": 0.98,
+      "uncertainty": null,
+      "source_evidence": "scan.pdf#page=67"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": "1.1",
+  "interactions": [
+    {
+      "id": "INT-001",
+      "physical_page": 1,
+      "printed_page_label": null,
+      "type": "NAVIGATION",
+      "label": "Mục lục",
+      "target": null,
+      "learning_purpose": "Navigate to a major section.",
+      "student_action": "Tap to navigate.",
+      "page_role": "TOC",
+      "rect": {
+        "coordinate_system": "NORMALIZED_TOP_LEFT",
+        "x": 0.1,
+        "y": 0.1,
+        "w": 0.2,
+        "h": 0.08
+      },
+      "display": "internal-link",
+      "fallback": "PDF internal link",
+      "priority": "P0",
+      "qa_state": "PENDING"
+    }
+  ]
+}

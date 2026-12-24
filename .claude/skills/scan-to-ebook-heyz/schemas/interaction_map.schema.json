@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openai.local/scan-to-ebook/v1.1/interaction_map.schema.json",
+  "title": "Heyzine Interaction Map v1.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "interactions"
+  ],
+  "properties": {
+    "version": {
+      "const": "1.1"
+    },
+    "interactions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "physical_page",
+          "type",
+          "label",
+          "page_role",
+          "priority",
+          "qa_state",
+          "rect"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "physical_page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "printed_page_label": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "type": {
+            "enum": [
+              "WEB",
+              "VIDEO",
+              "AUDIO",
+              "PRIMARY_SOURCE",
+              "DIAGRAM",
+              "TIMELINE",
+              "CONCEPT_MAP",
+              "FORM",
+              "QUIZ",
+              "REFLECTION",
+              "GLOSSARY",
+              "NAVIGATION"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "learning_purpose": {
+            "type": "string"
+          },
+          "student_action": {
+            "type": "string"
+          },
+          "page_role": {
+            "enum": [
+              "READING",
+              "TOC",
+              "CHAPTER_HUB",
+              "INTERACTION_ANCHOR",
+              "REVIEW",
+              "REFERENCE",
+              "NAVIGATION_ONLY"
+            ]
+          },
+          "rect": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "coordinate_system",
+                  "x",
+                  "y",
+                  "w",
+                  "h"
+                ],
+                "properties": {
+                  "coordinate_system": {
+                    "const": "NORMALIZED_TOP_LEFT"
+                  },
+                  "x": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "y": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "w": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "maximum": 1
+                  },
+                  "h": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "maximum": 1
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "coordinate_system",
+                  "x0",
+                  "y0",
+                  "x1",
+                  "y1"
+                ],
+                "properties": {
+                  "coordinate_system": {
+                    "const": "PDF_POINTS_BOTTOM_LEFT"
+                  },
+                  "x0": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "y0": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "x1": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  "y1": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  }
+                }
+              }
+            ]
+          },
+          "display": {
+            "type": "string"
+          },
+          "fallback": {
+            "type": "string"
+          },
+          "priority": {
+            "enum": [
+              "P0",
+              "P1",
+              "P2",
+              "P3"
+            ]
+          },
+          "qa_state": {
+            "enum": [
+              "PENDING",
+              "PASS",
+              "FAIL",
+              "N/A"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

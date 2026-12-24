@@ -1,0 +1,13 @@
+{
+  "benchmark": "HEYZ-B01-MLN131-2026",
+  "sha256": "9d6a7f3ea1325bea25bf35b55ce9036307835ca242821bbfab7c547adcd963e7",
+  "pdf_pages": 130,
+  "printed_pages": 256,
+  "gold_standard": {
+    "pdf_start": 7,
+    "pdf_end": 25,
+    "printed_start": 11,
+    "printed_end": 47
+  },
+  "status": "SOURCE_LOCKED_NOT_CERTIFIED"
+}

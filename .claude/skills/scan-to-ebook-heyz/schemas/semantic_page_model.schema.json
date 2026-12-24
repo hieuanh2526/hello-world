@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openai.local/scan-to-ebook/v1.1/semantic_page_model.schema.json",
+  "title": "Semantic Page Model v1.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "model_version",
+    "source_page_id",
+    "sequence_index",
+    "printed_page_label",
+    "blocks"
+  ],
+  "properties": {
+    "model_version": {
+      "const": "1.1"
+    },
+    "source_page_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sequence_index": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "printed_page_label": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "page_size": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "width",
+        "height",
+        "unit"
+      ],
+      "properties": {
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "unit": {
+          "enum": [
+            "pt",
+            "px",
+            "mm"
+          ]
+        }
+      }
+    },
+    "language": {
+      "type": "string",
+      "default": "vi"
+    },
+    "blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "block_id",
+          "order",
+          "type",
+          "text"
+        ],
+        "properties": {
+          "block_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "type": {
+            "enum": [
+              "HEADING",
+              "PARAGRAPH",
+              "QUOTE",
+              "LIST_ITEM",
+              "FOOTNOTE",
+              "PAGE_NUMBER",
+              "FIGURE",
+              "FIGURE_CAPTION",
+              "TABLE",
+              "TABLE_CELL",
+              "SIDEBAR",
+              "OTHER"
+            ]
+          },
+          "text": {
+            "type": "string"
+          },
+          "bbox_normalized": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "additionalProperties": false,
+            "required": [
+              "x",
+              "y",
+              "w",
+              "h"
+            ],
+            "properties": {
+              "x": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "y": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "w": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 1
+              },
+              "h": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 1
+              }
+            }
+          },
+          "style": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "bold": {
+                "type": "boolean"
+              },
+              "italic": {
+                "type": "boolean"
+              },
+              "superscript": {
+                "type": "boolean"
+              },
+              "level": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1
+              }
+            }
+          },
+          "footnote_marker": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "uncertainty": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_evidence": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
