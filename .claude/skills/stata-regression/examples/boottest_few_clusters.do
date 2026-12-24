@@ -10,8 +10,10 @@ use "${data_final}/analysis.dta", clear
 * Suppose treatment is at the state level and there are only
 * ~12 states. Cluster-robust SEs will undercover.
 
-reghdfe outcome treat controls_*, ///
-    absorb(unit_id year) cluster(state)
+* Absorb one set of FE only; year enters as dummies, because boottest
+* may refuse several absorbed sets (depends on version).
+reghdfe outcome treat controls_* i.year, ///
+    absorb(unit_id) vce(cluster state)
 estimates store reghdfe_main
 
 * ---- 1. Wild cluster bootstrap (Rademacher) ------------------

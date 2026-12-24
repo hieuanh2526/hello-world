@@ -261,7 +261,8 @@ rdrobust y x, c(0) fuzzy(treatment)
 ### 8.1 Wild cluster bootstrap (`boottest`)
 
 ```stata
-reghdfe y treat controls, absorb(unit year) cluster(state)
+* One absorbed FE set only; see SKILL.md, Inference
+reghdfe y treat controls i.year, absorb(unit) vce(cluster state)
 
 boottest treat, reps(9999) cluster(state) ///
     weight(rademacher) seed(20240101)

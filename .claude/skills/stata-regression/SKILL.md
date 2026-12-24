@@ -177,15 +177,19 @@ Bandwidth sensitivity:
 ```
 Number of clusters G:
   G >= 50      → vce(cluster cl) is fine
-  30 <= G < 50 → reg2hdfe or boottest with t-statistic correction
-  G < 30       → wild cluster bootstrap via boottest, type(rademacher)
+  30 <= G < 50 → report boottest p-values next to vce(cluster cl)
+  G < 30       → wild cluster bootstrap via boottest, weighttype(rademacher)
+  G < ~12      → weighttype(webb): Rademacher has only 2^G distinct draws
 
 Multi-way clustering:
-  Use vce2way (or `, vce(cluster cl1 cl2)` in some commands).
+  reghdfe y x, absorb(unit time) vce(cluster cl1 cl2)
   Only when there is real correlation along both dimensions.
 
-Few-cluster small-sample fix in reghdfe:
-  reghdfe y x, absorb(unit time) vce(cluster unit, suite(boot))
+Few clusters after reghdfe (the bootstrap is a separate postestimation step,
+not a vce() option). Absorb ONE set of fixed effects and enter the other as
+dummies: boottest may refuse several absorbed sets, depending on version.
+  reghdfe y x i.time, absorb(unit) vce(cluster unit)
+  boottest x, reps(9999) weighttype(rademacher) seed(20240101) nograph
 ```
 
 ## Output Skeleton
@@ -272,7 +276,7 @@ esttab main twoway controls using "${results}/Tables/table_did_main.tex", ///
 - Estimation: `reghdfe`, `ivreg2`, `ivreghdfe`, `weakivtest`.
 - Modern DiD: `csdid`, `did_imputation`, `did_multiplegt_dyn`, `eventstudyinteract`, `jwdid`.
 - RDD: `rdrobust`, `rddensity`.
-- Inference: `boottest`, `vce2way`.
+- Inference: `boottest`; two-way clustering via `reghdfe, vce(cluster a b)`.
 - Tables and figures: `estout` (provides `esttab`), `coefplot`, `outreg2`.
 
 ```stata
