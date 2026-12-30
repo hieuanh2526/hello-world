@@ -1,5 +1,6 @@
 ---
 name: orx-compute
+disable-model-invocation: true
 description: "Launch, size, price and stop runs on any backend. Use before any launch or relaunch, when choosing or configuring compute, when a run OOMs, stalls or times out, or for a standalone machine."
 ---
 

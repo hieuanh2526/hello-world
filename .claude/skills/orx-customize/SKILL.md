@@ -1,5 +1,6 @@
 ---
 name: orx-customize
+disable-model-invocation: true
 description: "Add skills, LaTeX templates, agents or model providers, or change the user's OpenResearch instructions. Use to save one for every project, remember a preference, or fix how a model shows."
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: orx-git
+disable-model-invocation: true
 description: "Work with experiment branches and shared worktrees. Use before committing, branching, comparing experiments, or editing a worktree another chat shares."
 ---
 

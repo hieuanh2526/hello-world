@@ -1,5 +1,6 @@
 ---
 name: openresearch-cli
+disable-model-invocation: true
 description: Use the `orx` CLI to run local OpenResearch projects from a terminal — create experiment branches, launch and supervise compute, inspect logs and evidence, and manage the experiment tree. Read this before driving `orx` programmatically.
 ---
 

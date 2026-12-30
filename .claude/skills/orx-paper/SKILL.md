@@ -1,5 +1,6 @@
 ---
 name: orx-paper
+disable-model-invocation: true
 description: "Draft a paper or preprint in LaTeX. Use for a paper, manuscript, arXiv or submission draft, or a section of one; reports belong to orx-reports."
 ---
 

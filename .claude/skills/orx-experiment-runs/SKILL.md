@@ -1,5 +1,6 @@
 ---
 name: orx-experiment-runs
+disable-model-invocation: true
 description: "Run telemetry, stage plans, charts, stop rules and watcher flags."
 ---
 

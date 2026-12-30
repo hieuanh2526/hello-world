@@ -1,5 +1,6 @@
 ---
 name: orx-python-env
+disable-model-invocation: true
 description: "Choose and set up Python environments. Use before installing packages, creating or syncing an environment, or running a Python utility that needs a third-party package."
 ---
 

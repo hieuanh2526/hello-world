@@ -1,5 +1,6 @@
 ---
 name: orx-project-admin
+disable-model-invocation: true
 description: "Share, publish, import or rename a project, and look up ids. Use when the user asks to share, publish or import a project, or you need a project, experiment, run or org id."
 ---
 

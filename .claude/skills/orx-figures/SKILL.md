@@ -1,5 +1,6 @@
 ---
 name: orx-figures
+disable-model-invocation: true
 description: "Make charts and publication figures. Use before writing plotting code or fixing a figure."
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: orx-swarm
+disable-model-invocation: true
 description: "Plan, configure, and propose a multi-agent Research Swarm. Use whenever the user asks for a swarm, runs /swarm, or wants parallel experimentation."
 ---
 

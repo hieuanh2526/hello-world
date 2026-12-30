@@ -1,5 +1,6 @@
 ---
 name: orx-lit-review
+disable-model-invocation: true
 description: "Answer from the research literature. Use before explaining or comparing concepts, judging a research claim, or writing related work, even when no paper is named."
 ---
 

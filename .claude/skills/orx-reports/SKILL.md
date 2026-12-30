@@ -1,5 +1,6 @@
 ---
 name: orx-reports
+disable-model-invocation: true
 description: "Write files meant to outlast the chat into the artifacts directory. Use before writing a report, a summary or any other artifact."
 ---
 
